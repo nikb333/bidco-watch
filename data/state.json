@@ -1,37 +1,37 @@
 {
- "last_frontier_base": 70454751,
+ "last_frontier_base": 70456351,
  "last_run": {
-  "started_utc": "2026-11-28T11:59:05+00:00",
-  "finished_utc": "2026-11-28T12:21:31+00:00",
-  "elapsed_min": 22.4,
+  "started_utc": "2026-11-29T19:24:14+00:00",
+  "finished_utc": "2026-11-29T20:49:36+00:00",
+  "elapsed_min": 85.4,
   "status": "ok",
   "error": "",
-  "frontier_base": 70454751,
+  "frontier_base": 70456351,
   "window": [
-   "704543528",
-   "704547517"
+   "704547526",
+   "704563511"
   ],
-  "slots_swept": 645,
-  "slots_queued": 647,
+  "slots_swept": 2521,
+  "slots_queued": 2524,
   "slots_left": 0,
   "gaps_queued": 2,
-  "recheck_queued": 189,
-  "companies": 28630,
+  "recheck_queued": 857,
+  "companies": 28707,
   "trailing_slots": 20000,
-  "slots_errored": 2,
+  "slots_errored": 3,
   "ledger_new": 0,
   "ledger_waiting": 22,
   "ledger_in_register": 192,
   "coverage": {
-   "from_acn": "704343528",
-   "to_acn": "704547517",
-   "slots": 20400,
-   "checked": 20398,
+   "from_acn": "704347526",
+   "to_acn": "704563511",
+   "slots": 21600,
+   "checked": 21598,
    "remaining": 2,
-   "companies": 5108,
+   "companies": 5263,
    "register_known": true,
    "register_to_acn": "704360887",
-   "slots_per_day": 2940,
+   "slots_per_day": 2938,
    "rate_per_min": 48,
    "run_minutes": 335,
    "zones": [
@@ -39,27 +39,27 @@
      "key": "new",
      "label": "New registrations",
      "why": "Everything registered since the last finished sweep. These go to the front of the queue on every run, so this should sit at or near 100%. Note what 'checked' means: the slot has been looked at once. A company that registers into a slot an earlier run already found empty is caught by the re-check in the next pass, not here.",
-     "from_acn": "704543528",
-     "to_acn": "704547517",
-     "slots": 400,
-     "checked": 400,
+     "from_acn": "704547526",
+     "to_acn": "704563511",
+     "slots": 1600,
+     "checked": 1600,
      "remaining": 0,
-     "days": 0.1,
+     "days": 0.5,
      "covered_by_register": 0,
-     "companies": 56
+     "companies": 152
     },
     {
      "key": "catchup",
      "label": "Back-fill of older slots",
      "why": "Slots an earlier run ran out of clock before reaching, plus a second look at slots that came back empty - ACNs are handed out ahead of use, so an empty slot can fill in later. Deliberately queued behind the new slots: if a run runs short, this is the right thing to lose.",
-     "from_acn": "704343528",
-     "to_acn": "704543519",
+     "from_acn": "704347526",
+     "to_acn": "704547517",
      "slots": 20000,
      "checked": 19998,
      "remaining": 2,
      "days": 6.8,
-     "covered_by_register": 1737,
-     "companies": 5052
+     "covered_by_register": 1337,
+     "companies": 5111
     }
    ],
    "passes": [
@@ -67,9 +67,9 @@
      "key": "new",
      "n": 1,
      "label": "New registrations",
-     "from_acn": "704543528",
-     "to_acn": "704547517",
-     "total": 400,
+     "from_acn": "704547526",
+     "to_acn": "704563511",
+     "total": 1600,
      "outstanding": 0,
      "why": "Everything issued since the last finished sweep. First in the queue on every run. This is the number that says whether you are current."
     },
@@ -77,8 +77,8 @@
      "key": "gaps",
      "n": 2,
      "label": "Never looked at",
-     "from_acn": "704343528",
-     "to_acn": "704543519",
+     "from_acn": "704347526",
+     "to_acn": "704547517",
      "total": 20000,
      "outstanding": 2,
      "why": "Slots inside the trailing window that no run has ever queried - what a run that ran out of clock leaves behind. Nothing has seen these, so they outrank re-checks."
@@ -87,22 +87,22 @@
      "key": "recheck",
      "n": 3,
      "label": "Second look at empty slots",
-     "from_acn": "703697518",
-     "to_acn": "704347517",
-     "total": 0,
-     "outstanding": 0,
+     "from_acn": "703713517",
+     "to_acn": "704363511",
+     "total": 1,
+     "outstanding": 1,
      "bands": [
       {
        "band": "20k-27k back",
-       "outstanding": 0,
-       "from_acn": "704277510",
-       "to_acn": "704347517"
+       "outstanding": 1,
+       "from_acn": "704293514",
+       "to_acn": "704363511"
       },
       {
        "band": "72k-85k back",
        "outstanding": 0,
-       "from_acn": "703697518",
-       "to_acn": "703827516"
+       "from_acn": "703713517",
+       "to_acn": "703843510"
       }
      ],
      "why": "Slots already queried that came back empty. ACNs are issued ahead of use, so a company can appear in a slot an earlier run found bare. Each gets exactly two more looks, timed to the two observed lag clusters."
@@ -113,307 +113,101 @@
      "label": "Shelf companies, re-queried",
      "from_acn": "",
      "to_acn": "",
-     "total": 65,
-     "outstanding": 65,
+     "total": 73,
+     "outstanding": 73,
      "rolling": true,
      "why": "Companies registered under a numeric placeholder name and renamed later - re-asked for 120 days. This never reaches zero by design; it is a rolling window, not a backlog."
     }
    ],
    "buckets": [
     {
-     "from": "704343528",
-     "to": "704360510",
-     "checked": 1700,
-     "slots": 1700,
+     "from": "704347526",
+     "to": "704365515",
+     "checked": 1800,
+     "slots": 1800,
      "zone": "catchup"
     },
     {
-     "from": "704360529",
-     "to": "704377515",
-     "checked": 1700,
-     "slots": 1700,
+     "from": "704365524",
+     "to": "704383513",
+     "checked": 1800,
+     "slots": 1800,
      "zone": "catchup"
     },
     {
-     "from": "704377524",
-     "to": "704394516",
-     "checked": 1700,
-     "slots": 1700,
+     "from": "704383522",
+     "to": "704401516",
+     "checked": 1800,
+     "slots": 1800,
      "zone": "catchup"
     },
     {
-     "from": "704394525",
-     "to": "704411512",
-     "checked": 1700,
-     "slots": 1700,
+     "from": "704401525",
+     "to": "704419518",
+     "checked": 1800,
+     "slots": 1800,
      "zone": "catchup"
     },
     {
-     "from": "704411521",
-     "to": "704428517",
-     "checked": 1700,
-     "slots": 1700,
+     "from": "704419527",
+     "to": "704437516",
+     "checked": 1800,
+     "slots": 1800,
      "zone": "catchup"
     },
     {
-     "from": "704428526",
-     "to": "704445518",
-     "checked": 1700,
-     "slots": 1700,
+     "from": "704437525",
+     "to": "704455514",
+     "checked": 1800,
+     "slots": 1800,
      "zone": "catchup"
     },
     {
-     "from": "704445527",
-     "to": "704462519",
-     "checked": 1700,
-     "slots": 1700,
+     "from": "704455523",
+     "to": "704473512",
+     "checked": 1800,
+     "slots": 1800,
      "zone": "catchup"
     },
     {
-     "from": "704462528",
-     "to": "704479514",
-     "checked": 1700,
-     "slots": 1700,
+     "from": "704473521",
+     "to": "704491510",
+     "checked": 1800,
+     "slots": 1800,
      "zone": "catchup"
     },
     {
-     "from": "704479523",
-     "to": "704496515",
-     "checked": 1700,
-     "slots": 1700,
+     "from": "704491529",
+     "to": "704509517",
+     "checked": 1800,
+     "slots": 1800,
      "zone": "catchup"
     },
     {
-     "from": "704496524",
-     "to": "704513511",
-     "checked": 1700,
-     "slots": 1700,
+     "from": "704509526",
+     "to": "704527515",
+     "checked": 1799,
+     "slots": 1800,
      "zone": "catchup"
     },
     {
-     "from": "704513520",
-     "to": "704530512",
-     "checked": 1699,
-     "slots": 1700,
+     "from": "704527524",
+     "to": "704545513",
+     "checked": 1799,
+     "slots": 1800,
      "zone": "catchup"
     },
     {
-     "from": "704530521",
-     "to": "704547517",
-     "checked": 1699,
-     "slots": 1700,
+     "from": "704545522",
+     "to": "704563511",
+     "checked": 1800,
+     "slots": 1800,
      "zone": "catchup"
     }
    ]
   }
  },
  "history": [
-  {
-   "finished_utc": "2026-10-11T15:47:38+00:00",
-   "elapsed_min": 61.6,
-   "status": "ok",
-   "error": "",
-   "frontier_base": 70314151,
-   "window": [
-    "703127520",
-    "703141511"
-   ],
-   "slots_swept": 1816,
-   "slots_queued": 1818,
-   "slots_left": 0,
-   "gaps_queued": 2,
-   "recheck_queued": 331,
-   "companies": 17156,
-   "trailing_slots": 20000,
-   "slots_errored": 2,
-   "ledger_new": 0,
-   "ledger_waiting": 10,
-   "ledger_in_register": 76,
-   "coverage": {
-    "from_acn": "702927526",
-    "to_acn": "703141511",
-    "slots": 21400,
-    "checked": 21398,
-    "remaining": 2,
-    "companies": 5086,
-    "register_known": true,
-    "register_to_acn": "702946898",
-    "slots_per_day": 2863,
-    "rate_per_min": 48,
-    "run_minutes": 335,
-    "zones": [
-     {
-      "key": "new",
-      "label": "New registrations",
-      "why": "Everything registered since the last finished sweep. These go to the front of the queue on every run, so this should sit at or near 100%. Note what 'checked' means: the slot has been looked at once. A company that registers into a slot an earlier run already found empty is caught by the re-check in the next pass, not here.",
-      "from_acn": "703127520",
-      "to_acn": "703141511",
-      "slots": 1400,
-      "checked": 1400,
-      "remaining": 0,
-      "days": 0.5,
-      "covered_by_register": 0,
-      "companies": 127
-     },
-     {
-      "key": "catchup",
-      "label": "Back-fill of older slots",
-      "why": "Slots an earlier run ran out of clock before reaching, plus a second look at slots that came back empty - ACNs are handed out ahead of use, so an empty slot can fill in later. Deliberately queued behind the new slots: if a run runs short, this is the right thing to lose.",
-      "from_acn": "702927526",
-      "to_acn": "703127511",
-      "slots": 20000,
-      "checked": 19998,
-      "remaining": 2,
-      "days": 7.0,
-      "covered_by_register": 1938,
-      "companies": 4959
-     }
-    ],
-    "passes": [
-     {
-      "key": "new",
-      "n": 1,
-      "label": "New registrations",
-      "from_acn": "703127520",
-      "to_acn": "703141511",
-      "total": 1400,
-      "outstanding": 0,
-      "why": "Everything issued since the last finished sweep. First in the queue on every run. This is the number that says whether you are current."
-     },
-     {
-      "key": "gaps",
-      "n": 2,
-      "label": "Never looked at",
-      "from_acn": "702927526",
-      "to_acn": "703127511",
-      "total": 20000,
-      "outstanding": 2,
-      "why": "Slots inside the trailing window that no run has ever queried - what a run that ran out of clock leaves behind. Nothing has seen these, so they outrank re-checks."
-     },
-     {
-      "key": "recheck",
-      "n": 3,
-      "label": "Second look at empty slots",
-      "from_acn": "702291512",
-      "to_acn": "702941517",
-      "total": 0,
-      "outstanding": 0,
-      "bands": [
-       {
-        "band": "20k-27k back",
-        "outstanding": 0,
-        "from_acn": "702871510",
-        "to_acn": "702941517"
-       },
-       {
-        "band": "72k-85k back",
-        "outstanding": 0,
-        "from_acn": "702291512",
-        "to_acn": "702421510"
-       }
-      ],
-      "why": "Slots already queried that came back empty. ACNs are issued ahead of use, so a company can appear in a slot an earlier run found bare. Each gets exactly two more looks, timed to the two observed lag clusters."
-     },
-     {
-      "key": "shelf",
-      "n": 4,
-      "label": "Shelf companies, re-queried",
-      "from_acn": "",
-      "to_acn": "",
-      "total": 87,
-      "outstanding": 87,
-      "rolling": true,
-      "why": "Companies registered under a numeric placeholder name and renamed later - re-asked for 120 days. This never reaches zero by design; it is a rolling window, not a backlog."
-     }
-    ],
-    "buckets": [
-     {
-      "from": "702927526",
-      "to": "702945346",
-      "checked": 1783,
-      "slots": 1783,
-      "zone": "catchup"
-     },
-     {
-      "from": "702945355",
-      "to": "702963175",
-      "checked": 1783,
-      "slots": 1783,
-      "zone": "catchup"
-     },
-     {
-      "from": "702963184",
-      "to": "702981002",
-      "checked": 1783,
-      "slots": 1783,
-      "zone": "catchup"
-     },
-     {
-      "from": "702981011",
-      "to": "702998838",
-      "checked": 1783,
-      "slots": 1783,
-      "zone": "catchup"
-     },
-     {
-      "from": "702998847",
-      "to": "703016666",
-      "checked": 1783,
-      "slots": 1783,
-      "zone": "catchup"
-     },
-     {
-      "from": "703016675",
-      "to": "703034495",
-      "checked": 1782,
-      "slots": 1783,
-      "zone": "catchup"
-     },
-     {
-      "from": "703034502",
-      "to": "703052322",
-      "checked": 1783,
-      "slots": 1783,
-      "zone": "catchup"
-     },
-     {
-      "from": "703052331",
-      "to": "703070151",
-      "checked": 1783,
-      "slots": 1783,
-      "zone": "catchup"
-     },
-     {
-      "from": "703070160",
-      "to": "703087987",
-      "checked": 1783,
-      "slots": 1783,
-      "zone": "catchup"
-     },
-     {
-      "from": "703087996",
-      "to": "703105819",
-      "checked": 1783,
-      "slots": 1783,
-      "zone": "catchup"
-     },
-     {
-      "from": "703105828",
-      "to": "703123648",
-      "checked": 1782,
-      "slots": 1783,
-      "zone": "catchup"
-     },
-     {
-      "from": "703123657",
-      "to": "703141511",
-      "checked": 1787,
-      "slots": 1787,
-      "zone": "catchup"
-     }
-    ]
-   }
-  },
   {
    "finished_utc": "2026-10-12T15:42:13+00:00",
    "elapsed_min": 152.5,
@@ -12550,6 +12344,213 @@
       "to": "704547517",
       "checked": 1699,
       "slots": 1700,
+      "zone": "catchup"
+     }
+    ]
+   }
+  },
+  {
+   "started_utc": "2026-11-29T19:24:14+00:00",
+   "finished_utc": "2026-11-29T20:49:36+00:00",
+   "elapsed_min": 85.4,
+   "status": "ok",
+   "error": "",
+   "frontier_base": 70456351,
+   "window": [
+    "704547526",
+    "704563511"
+   ],
+   "slots_swept": 2521,
+   "slots_queued": 2524,
+   "slots_left": 0,
+   "gaps_queued": 2,
+   "recheck_queued": 857,
+   "companies": 28707,
+   "trailing_slots": 20000,
+   "slots_errored": 3,
+   "ledger_new": 0,
+   "ledger_waiting": 22,
+   "ledger_in_register": 192,
+   "coverage": {
+    "from_acn": "704347526",
+    "to_acn": "704563511",
+    "slots": 21600,
+    "checked": 21598,
+    "remaining": 2,
+    "companies": 5263,
+    "register_known": true,
+    "register_to_acn": "704360887",
+    "slots_per_day": 2938,
+    "rate_per_min": 48,
+    "run_minutes": 335,
+    "zones": [
+     {
+      "key": "new",
+      "label": "New registrations",
+      "why": "Everything registered since the last finished sweep. These go to the front of the queue on every run, so this should sit at or near 100%. Note what 'checked' means: the slot has been looked at once. A company that registers into a slot an earlier run already found empty is caught by the re-check in the next pass, not here.",
+      "from_acn": "704547526",
+      "to_acn": "704563511",
+      "slots": 1600,
+      "checked": 1600,
+      "remaining": 0,
+      "days": 0.5,
+      "covered_by_register": 0,
+      "companies": 152
+     },
+     {
+      "key": "catchup",
+      "label": "Back-fill of older slots",
+      "why": "Slots an earlier run ran out of clock before reaching, plus a second look at slots that came back empty - ACNs are handed out ahead of use, so an empty slot can fill in later. Deliberately queued behind the new slots: if a run runs short, this is the right thing to lose.",
+      "from_acn": "704347526",
+      "to_acn": "704547517",
+      "slots": 20000,
+      "checked": 19998,
+      "remaining": 2,
+      "days": 6.8,
+      "covered_by_register": 1337,
+      "companies": 5111
+     }
+    ],
+    "passes": [
+     {
+      "key": "new",
+      "n": 1,
+      "label": "New registrations",
+      "from_acn": "704547526",
+      "to_acn": "704563511",
+      "total": 1600,
+      "outstanding": 0,
+      "why": "Everything issued since the last finished sweep. First in the queue on every run. This is the number that says whether you are current."
+     },
+     {
+      "key": "gaps",
+      "n": 2,
+      "label": "Never looked at",
+      "from_acn": "704347526",
+      "to_acn": "704547517",
+      "total": 20000,
+      "outstanding": 2,
+      "why": "Slots inside the trailing window that no run has ever queried - what a run that ran out of clock leaves behind. Nothing has seen these, so they outrank re-checks."
+     },
+     {
+      "key": "recheck",
+      "n": 3,
+      "label": "Second look at empty slots",
+      "from_acn": "703713517",
+      "to_acn": "704363511",
+      "total": 1,
+      "outstanding": 1,
+      "bands": [
+       {
+        "band": "20k-27k back",
+        "outstanding": 1,
+        "from_acn": "704293514",
+        "to_acn": "704363511"
+       },
+       {
+        "band": "72k-85k back",
+        "outstanding": 0,
+        "from_acn": "703713517",
+        "to_acn": "703843510"
+       }
+      ],
+      "why": "Slots already queried that came back empty. ACNs are issued ahead of use, so a company can appear in a slot an earlier run found bare. Each gets exactly two more looks, timed to the two observed lag clusters."
+     },
+     {
+      "key": "shelf",
+      "n": 4,
+      "label": "Shelf companies, re-queried",
+      "from_acn": "",
+      "to_acn": "",
+      "total": 73,
+      "outstanding": 73,
+      "rolling": true,
+      "why": "Companies registered under a numeric placeholder name and renamed later - re-asked for 120 days. This never reaches zero by design; it is a rolling window, not a backlog."
+     }
+    ],
+    "buckets": [
+     {
+      "from": "704347526",
+      "to": "704365515",
+      "checked": 1800,
+      "slots": 1800,
+      "zone": "catchup"
+     },
+     {
+      "from": "704365524",
+      "to": "704383513",
+      "checked": 1800,
+      "slots": 1800,
+      "zone": "catchup"
+     },
+     {
+      "from": "704383522",
+      "to": "704401516",
+      "checked": 1800,
+      "slots": 1800,
+      "zone": "catchup"
+     },
+     {
+      "from": "704401525",
+      "to": "704419518",
+      "checked": 1800,
+      "slots": 1800,
+      "zone": "catchup"
+     },
+     {
+      "from": "704419527",
+      "to": "704437516",
+      "checked": 1800,
+      "slots": 1800,
+      "zone": "catchup"
+     },
+     {
+      "from": "704437525",
+      "to": "704455514",
+      "checked": 1800,
+      "slots": 1800,
+      "zone": "catchup"
+     },
+     {
+      "from": "704455523",
+      "to": "704473512",
+      "checked": 1800,
+      "slots": 1800,
+      "zone": "catchup"
+     },
+     {
+      "from": "704473521",
+      "to": "704491510",
+      "checked": 1800,
+      "slots": 1800,
+      "zone": "catchup"
+     },
+     {
+      "from": "704491529",
+      "to": "704509517",
+      "checked": 1800,
+      "slots": 1800,
+      "zone": "catchup"
+     },
+     {
+      "from": "704509526",
+      "to": "704527515",
+      "checked": 1799,
+      "slots": 1800,
+      "zone": "catchup"
+     },
+     {
+      "from": "704527524",
+      "to": "704545513",
+      "checked": 1799,
+      "slots": 1800,
+      "zone": "catchup"
+     },
+     {
+      "from": "704545522",
+      "to": "704563511",
+      "checked": 1800,
+      "slots": 1800,
       "zone": "catchup"
      }
     ]
