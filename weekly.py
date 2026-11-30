@@ -31,7 +31,7 @@ UA = f"bidco-watch/1.0 (+{UA})" if UA else "bidco-watch/1.0"
 CKAN = "https://data.gov.au/data/api/3/action/package_search?q=ASIC+company+register&rows=5"
 
 sys.path.insert(0, str(ROOT))
-from sweep import ROLE, BID, NOISE, stem_key, role_of  # noqa: E402
+from sweep import ROLE, BID, NOISE, stem_key, role_of, group  # noqa: E402
 
 WINDOW_DAYS = int(__import__("os").environ.get("WEEKLY_WINDOW_DAYS", "180"))
 
@@ -233,6 +233,28 @@ def main() -> int:
             print(f"   -> {n}")
         out["ledger_crossed"] = crossed
         out["ledger_waiting"] = still
+
+        # Rebuild the daily page's groupings from the ledger as it now stands.
+        #
+        # daily.json's stacks/singles/role_only are produced by the SWEEP, from the
+        # entries still waiting for the register. Flipping in_register above changes
+        # that set, but nothing rewrote the lists, so a vehicle that had just crossed
+        # into the register went on showing as an overnight find until the next sweep
+        # hours later. That is how a stack registered on 25 November came to sit at
+        # the top of the daily page on 1 December looking new - the migration had
+        # happened in the ledger and the page had not been told.
+        waiting = [v for v in ledger.values() if not v.get("in_register")]
+        stacks, bidcos, other = group(waiting)
+        dp = DATA / "daily.json"
+        if dp.exists():
+            try:
+                dj = json.loads(dp.read_text())
+            except Exception:
+                dj = {}
+            dj["stacks"], dj["singles"], dj["role_only"] = stacks, bidcos, other
+            dp.write_text(json.dumps(dj, indent=1))
+            print(f"daily page regrouped: {len(stacks)} stacks, {len(bidcos)} lone "
+                  f"Bidcos, {len(other)} other role names still awaiting the register")
 
     DATA.mkdir(exist_ok=True)
     (DATA / "weekly.json").write_text(json.dumps(out, indent=1))
