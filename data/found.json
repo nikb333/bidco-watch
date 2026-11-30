@@ -2758,5 +2758,65 @@
   "stem": "OT",
   "suburb": "BRISBANE CITY",
   "via": "API"
+ },
+ "704566978": {
+  "acn": "704566978",
+  "date": "2026-11-30",
+  "first_seen": "2026-11-30T11:50:57+00:00",
+  "in_register": false,
+  "name": "QFAB FINCO PTY LTD",
+  "role": "FINCO",
+  "state": "QLD",
+  "stem": "QFAB",
+  "suburb": "CALOUNDRA",
+  "via": "API"
+ },
+ "704572476": {
+  "acn": "704572476",
+  "date": "2026-11-30",
+  "first_seen": "2026-11-30T11:50:57+00:00",
+  "in_register": false,
+  "name": "FITZHENRY HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "NSW",
+  "stem": "FITZHENRY",
+  "suburb": "CHARLESTOWN",
+  "via": "API"
+ },
+ "704578272": {
+  "acn": "704578272",
+  "date": "2026-11-30",
+  "first_seen": "2026-11-30T11:50:57+00:00",
+  "in_register": false,
+  "name": "AVID IC FINCO HOLDINGS PTY LTD",
+  "role": "FINCO",
+  "state": "NSW",
+  "stem": "AVID IC",
+  "suburb": "SYDNEY",
+  "via": "API"
+ },
+ "704579260": {
+  "acn": "704579260",
+  "date": "2026-11-30",
+  "first_seen": "2026-11-30T11:50:57+00:00",
+  "in_register": false,
+  "name": "OJERDE HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "QLD",
+  "stem": "OJERDE",
+  "suburb": "UPPER MOUNT GRAVATT",
+  "via": "API"
+ },
+ "704582105": {
+  "acn": "704582105",
+  "date": "2026-11-30",
+  "first_seen": "2026-11-30T11:50:57+00:00",
+  "in_register": false,
+  "name": "AVID IC FINCO PTY LTD",
+  "role": "FINCO",
+  "state": "NSW",
+  "stem": "AVID IC",
+  "suburb": "SYDNEY",
+  "via": "API"
  }
 }
