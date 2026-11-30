@@ -309,7 +309,8 @@ function li(e){
   if(e.via)bits.push('<span class="via">'+esc(e.via)+'</span>');
   let chips='';
   if(e.isNew)chips+='<span class="new-chip">NEW</span>';
-  if(e.first_seen)chips+='<span class="via">found '+esc(when(e.first_seen))+'</span>';
+  if(e.first_seen)chips+='<span class="via">found '+esc(when(e.first_seen))+
+    ' · '+esc(ago(e.first_seen))+'</span>';
   if(e.family)chips+='<span class="fam-chip '+(e.familyKey?'key':'plain')+'">STACK · '+
     esc(e.family)+'</span>';
   return '<li><span class="nm">'+esc(e.name)+'</span><span class="acn">'+esc(e.acn)+'</span>'+
@@ -350,6 +351,15 @@ function hhmm(mins){const h=Math.floor(mins/60),m=Math.round(mins%60);
   return h? h+'h '+String(m).padStart(2,'0')+'m' : m+'m'}
 function when(i){const d=toDate(i);
   return d?d.toLocaleString('en-AU',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):(i||'—')}
+
+// How long ago, in words. An absolute date alone does not read as stale: a stack
+// found on 25 November and one found overnight looked identical on this page,
+// which is how a week-old family came to sit at the top looking new.
+function ago(i){const d=toDate(i); if(!d)return '';
+  const h=(Date.now()-d.getTime())/36e5;
+  if(h<1)return 'just now';
+  if(h<24)return Math.round(h)+'h ago';
+  const n=Math.round(h/24); return n+(n===1?' day ago':' days ago')}
 
 function render(D){
   const run=D.run||{}, wk=D.weekly||{}, rc=wk.reconciliation||{};
@@ -560,7 +570,9 @@ function render(D){
       rest.length, loose(rest.map(row)));
   const nb=wk.stacks_without_bidco||0;
   $('s-week').textContent='This report covers every company up to ACN '+
-    (wk.max_acn||'—')+'. '+(wk.dataset||'—')+' · last '+(wk.window_days||'—')+
+    (wk.max_acn||'—')+'. '+(wk.dataset||'—')+', ingested '+
+    (wk.generated_utc?when(wk.generated_utc)+' ('+ago(wk.generated_utc)+')':'never')+
+    ' · last '+(wk.window_days||'—')+
     ' days, newest first. Stacks are shown whether or not a Bidco is among them'+
     (nb?' — '+nb+' of these have none, and would have been invisible under a Bidco-only rule':'')+'.';
   $('c-week').textContent=(wk.stacks||0)+' stacks · '+(wk.bidcos||0)+' Bidcos · '+
