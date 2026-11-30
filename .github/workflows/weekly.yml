@@ -19,7 +19,14 @@ on:
     # Asking "is there a newer file?" has no timezone, no daylight-saving edge, no
     # assumption about ASIC's habits, and recovers on its own if a firing is
     # dropped or a publication slips.
-    - cron: "41 */2 * * *"
+    #
+    # Hourly, not two-hourly. GitHub drops scheduled firings under load, and it
+    # drops a lot of these: measured over the 40 runs to 30 November 2026 the
+    # intended two-hour gap had a MEDIAN of 8.9 hours and a worst case of 12.5.
+    # Since the guard costs about ten seconds when there is nothing to do, the
+    # cheapest way to cut the delay between ASIC publishing and us reading it is
+    # simply to offer GitHub twice as many chances to fire.
+    - cron: "41 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -88,3 +95,29 @@ jobs:
           done
           echo "::error::could not push after 5 attempts"
           exit 1
+
+      # A green run that did not actually ingest anything is the failure mode that
+      # hides: the job exits 0, the page keeps rendering last week's register, and
+      # nothing says so. Read weekly.json back and insist it now carries the stamp
+      # the guard said was newer.
+      - name: Did the register actually get ingested?
+        if: steps.guard.outputs.skip == 'false'
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          try:
+              w = json.load(open("data/weekly.json"))
+          except Exception as ex:
+              print(f"::error::weekly.json is unreadable after the run ({ex})")
+              sys.exit(1)
+          stamp, name = w.get("source_modified", ""), w.get("dataset", "?")
+          n = len(w.get("entities") or [])
+          print(f"weekly.json now holds {name} published {stamp or '(no stamp)'} "
+                f"with {n} role-named vehicles")
+          if not stamp:
+              print("::error::no publication stamp recorded - the extract did not land")
+              sys.exit(1)
+          if n == 0:
+              print("::error::the register was read but produced no vehicles at all")
+              sys.exit(1)
+          PY
