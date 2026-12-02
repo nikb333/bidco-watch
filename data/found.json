@@ -2840,5 +2840,29 @@
   "stem": "AVID IC",
   "suburb": "SYDNEY",
   "via": "API"
+ },
+ "704620244": {
+  "acn": "704620244",
+  "date": "2026-12-01",
+  "first_seen": "2026-12-01T21:30:53+00:00",
+  "in_register": false,
+  "name": "LEGACY ESTATE HOLD CO PTY LTD",
+  "role": "HOLDCO",
+  "state": "NSW",
+  "stem": "LEGACY ESTATE",
+  "suburb": "HAMILTON SOUTH",
+  "via": "API"
+ },
+ "704632342": {
+  "acn": "704632342",
+  "date": "2026-12-01",
+  "first_seen": "2026-12-01T21:30:53+00:00",
+  "in_register": false,
+  "name": "CM HOLDCO WA PTY LTD",
+  "role": "HOLDCO",
+  "state": "WA",
+  "stem": "CM WA",
+  "suburb": "HENDERSON",
+  "via": "API"
  }
 }
