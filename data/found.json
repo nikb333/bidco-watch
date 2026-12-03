@@ -2996,5 +2996,41 @@
   "stem": "BARINGS MARINA",
   "suburb": "SYDNEY",
   "via": "API"
+ },
+ "704686975": {
+  "acn": "704686975",
+  "date": "2026-12-03",
+  "first_seen": "2026-12-03T19:39:07+00:00",
+  "in_register": false,
+  "name": "VELOCITY VENTURE HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "NSW",
+  "stem": "VELOCITY VENTURE",
+  "suburb": "SYDNEY",
+  "via": "API"
+ },
+ "704697496": {
+  "acn": "704697496",
+  "date": "2026-12-03",
+  "first_seen": "2026-12-03T19:39:07+00:00",
+  "in_register": false,
+  "name": "JPPF ROWE BOND CO PTY LTD",
+  "role": "BONDCO",
+  "state": "QLD",
+  "stem": "JPPF ROWE",
+  "suburb": "ROBINA",
+  "via": "API"
+ },
+ "704702143": {
+  "acn": "704702143",
+  "date": "2026-12-03",
+  "first_seen": "2026-12-03T19:39:07+00:00",
+  "in_register": false,
+  "name": "CEDAR PACIFIC KINGSFORD FINCO PTY LTD",
+  "role": "FINCO",
+  "state": "QLD",
+  "stem": "CEDAR PACIFIC KINGSFORD",
+  "suburb": "BRISBANE CITY",
+  "via": "API"
  }
 }
