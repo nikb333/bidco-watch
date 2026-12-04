@@ -208,7 +208,7 @@ table.l td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:to
     <div class="bar"><i id="lv-bar"></i></div>
     <div class="row" style="margin-top:8px">
       <a class="n" id="lv-link" target="_blank" rel="noopener">View the run log</a>
-      <button class="refresh" id="lv-now">Refresh now</button>
+      <button class="refresh" id="lv-now">Update progress</button>
       <span class="n" id="lv-age"></span>
     </div>
   </div>
@@ -220,7 +220,7 @@ table.l td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:to
       <p class="sub" id="s-daily"></p>
       <div id="daily-list"></div>
       <div class="acts">
-        <a class="b pri" id="run-link" target="_blank" rel="noopener">Run now</a>
+        <a class="b pri" id="run-link" target="_blank" rel="noopener">Run now on GitHub ↗</a>
         <button class="b" id="dl-daily">Download findings</button>
         <a class="b" id="dl-all" target="_blank" rel="noopener">All companies (CSV)</a>
         <span class="note" id="run-note"></span>
@@ -232,7 +232,7 @@ table.l td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:to
       <p class="sub" id="s-week"></p>
       <div id="week-list"></div>
       <div class="acts">
-        <a class="b pri" id="week-run-link" target="_blank" rel="noopener">Refresh the register</a>
+        <a class="b pri" id="week-run-link" target="_blank" rel="noopener">Refresh on GitHub ↗</a>
         <button class="b" id="dl-week">Download CSV</button>
         <span class="note" id="week-run-note"></span>
       </div>
@@ -537,12 +537,13 @@ function render(D){
     const stale=!wk.max_acn;
     $('week-run-note').textContent = stale
       ? 'No register boundary on file — open the Actions page and press "Run workflow". Takes about five minutes.'
-      : 'Runs itself within ~2h of ASIC publishing. Opens the Actions page if you want it sooner.';
+      : 'Runs itself within about an hour of ASIC publishing. This link only opens the Actions page — press "Run workflow" there if you want it sooner.';
     if(stale) wl.classList.add('urgent');
   })();
-  $('run-note').textContent='Opens the Actions page — press "Run workflow". About '+
+  $('run-note').textContent='This link only OPENS GitHub Actions — it does not start a '+
+    'sweep. Press "Run workflow" there, then the green button. About '+
     hhmm((run.slots_queued||5000)/48)+' at the vendor’s 48/min limit; if it outlasts '+
-    'the six-hour job limit, the 2am and 5am Sydney starts resume from the checkpoint.';
+    'the six-hour job limit, the next firing resumes from the checkpoint.';
 
   // section 2
   // The register view is scanned often and what matters is what is NEW, so it is
