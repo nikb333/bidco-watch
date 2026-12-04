@@ -2742,6 +2742,18 @@
   "suburb": "MACKAY",
   "via": "API"
  },
+ "704514250": {
+  "acn": "704514250",
+  "date": "2026-11-27",
+  "first_seen": "2026-12-04T16:33:56+00:00",
+  "in_register": false,
+  "name": "LGS HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "VIC",
+  "stem": "LGS",
+  "suburb": "ST KILDA",
+  "via": "API"
+ },
  "704514447": {
   "acn": "704514447",
   "date": "2026-11-27",
@@ -2779,6 +2791,18 @@
   "state": "QLD",
   "stem": "OT",
   "suburb": "BRISBANE CITY",
+  "via": "API"
+ },
+ "704534332": {
+  "acn": "704534332",
+  "date": "2026-11-27",
+  "first_seen": "2026-12-04T16:33:56+00:00",
+  "in_register": false,
+  "name": "OA PORTFOLIO FINCO1 PTY LTD",
+  "role": "FINCO",
+  "state": "VIC",
+  "stem": "OA PORTFOLIO",
+  "suburb": "SOUTH YARRA",
   "via": "API"
  },
  "704566978": {
@@ -3031,6 +3055,66 @@
   "state": "QLD",
   "stem": "CEDAR PACIFIC KINGSFORD",
   "suburb": "BRISBANE CITY",
+  "via": "API"
+ },
+ "704722136": {
+  "acn": "704722136",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04T16:33:56+00:00",
+  "in_register": false,
+  "name": "MPB HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "WA",
+  "stem": "MPB",
+  "suburb": "LEEDERVILLE",
+  "via": "API"
+ },
+ "704727159": {
+  "acn": "704727159",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04T16:33:56+00:00",
+  "in_register": false,
+  "name": "QIII DC HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "QLD",
+  "stem": "QIII DC",
+  "suburb": "BRISBANE CITY",
+  "via": "API"
+ },
+ "704733853": {
+  "acn": "704733853",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04T16:33:56+00:00",
+  "in_register": false,
+  "name": "CAMBRIDGE HOLD CO PTY LTD",
+  "role": "HOLDCO",
+  "state": "QLD",
+  "stem": "CAMBRIDGE",
+  "suburb": "BRISBANE CITY",
+  "via": "API"
+ },
+ "704734618": {
+  "acn": "704734618",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04T16:33:56+00:00",
+  "in_register": false,
+  "name": "CQI LAND HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "QLD",
+  "stem": "CQI LAND",
+  "suburb": "BRISBANE CITY",
+  "via": "API"
+ },
+ "704737253": {
+  "acn": "704737253",
+  "date": "2026-12-04",
+  "first_seen": "2026-12-04T16:33:56+00:00",
+  "in_register": false,
+  "name": "BARINGS MIDCO KBM PTY LTD",
+  "role": "MIDCO",
+  "state": "NSW",
+  "stem": "BARINGS KBM",
+  "suburb": "SYDNEY",
   "via": "API"
  }
 }
