@@ -2,7 +2,7 @@ name: Daily ACN sweep
 
 on:
   schedule:
-    # One start a night inside a 10pm-8am Sydney window, and another only if the
+    # One start a night inside a 1am-8am Sydney window, and another only if the
     # previous one ran out of clock.
     #
     # The sweep is resumable by construction - it reads the checkpoint and queues
@@ -16,11 +16,25 @@ on:
     # the next firing instead of waiting for 2am, and a complete one is not
     # followed by two no-ops.
     #
-    # Fire EVERY hour at :23 and let the guard below decide. Twenty-one of the
-    # twenty-four firings exit in about eight seconds, which costs nothing on a
-    # public repo, and hourly removes a trap that a two-hourly schedule walks
-    # straight into.
+    # Fire every FIVE MINUTES - GitHub's shortest allowed interval - and let the
+    # guard below decide. Almost every firing exits in about eight seconds, which
+    # costs nothing on a public repo.
     #
+    # Five minutes rather than an hour because GitHub's scheduler is best effort
+    # and drops firings, and it drops nearly all of these. Measured over the 6.7
+    # days to 4 December 2026: 13 firings arrived out of the 160 an hourly cron
+    # asks for - a 92% drop rate, a MEDIAN gap of 9.9 hours and a worst case of
+    # 26.1. Against a seven-hour window that is a coin toss: 0.92^7 is a 56%
+    # chance of missing a night outright, and two of the seven nights in that
+    # sample were indeed missed, picked up hours later by the 26-hour backstop
+    # running at 08:30 instead.
+    #
+    # The window cannot be widened enough to fix that; only the number of chances
+    # can. Eighty-four firings in the window instead of seven takes the chance of
+    # missing a night from 56% to about 0.1% - one night every three years.
+    #
+    # The trap a two-hourly schedule walks into, kept here because it is still
+    # true of any coarse schedule:
     # The trap: cron knows nothing about daylight saving, so each Sydney start
     # time has two UTC candidates and the guard drops whichever is wrong -
     #   22:00 Sydney -> 12:00 UTC (AEST) / 11:00 UTC (AEDT)
@@ -39,7 +53,7 @@ on:
     # successful run is more than twenty hours old. That second clause is the
     # point: when GitHub drops a night, the next firing picks the work up instead
     # of waiting for someone to notice.
-    - cron: "23 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:        # this is the "Run now" button
 
 permissions:
@@ -78,8 +92,8 @@ jobs:
           # finish-to-start gap was 20.2 hours, and the sweep had wandered from
           # about 1am to about 7am.
           #
-          # So: sweep anywhere in the 22:00-07:59 Sydney window if no run has
-          # STARTED since the most recent 22:00 boundary. A late firing still
+          # So: sweep anywhere in the 01:00-07:59 Sydney window if no run has
+          # STARTED since the most recent 01:00 boundary. A late firing still
           # counts instead of missing its slot, exactly one run happens per night,
           # and the time self-corrects after a short run or a dropped firing.
           # slots_left > 0 means the last run hit its budget with work still
@@ -92,7 +106,7 @@ jobs:
           # terminator. The fallback is "no", not "yes": if state.json is
           # unreadable the 999 lands on the backstop and sweeps once, rather than
           # every firing sweeping and hammering the vendor API.
-          D=$(python3 -c "import json,datetime as d;from zoneinfo import ZoneInfo;S=ZoneInfo('Australia/Sydney');n=d.datetime.now(d.timezone.utc);L=n.astimezone(S);a=L.replace(hour=22,minute=0,second=0,microsecond=0)-d.timedelta(days=1 if L.hour<22 else 0);r=json.load(open('data/state.json'))['last_run'];p=lambda t:d.datetime.fromisoformat(t.replace('Z','+00:00'));s=p(r.get('started_utc') or r['finished_utc']);print(L.hour,int((n-p(r['finished_utc'])).total_seconds()//3600),'yes' if (L.hour>=22 or L.hour<8) and (s<a or int(r.get('slots_left') or 0)>0) else 'no',s.astimezone(S).strftime('%d-%b-%H:%M'),a.strftime('%d-%b-%H:%M'),int(r.get('slots_left') or 0))" 2>/dev/null || echo "99 999 no unknown unknown 0")
+          D=$(python3 -c "import json,datetime as d;from zoneinfo import ZoneInfo;S=ZoneInfo('Australia/Sydney');n=d.datetime.now(d.timezone.utc);L=n.astimezone(S);a=L.replace(hour=1,minute=0,second=0,microsecond=0)-d.timedelta(days=1 if L.hour<1 else 0);r=json.load(open('data/state.json'))['last_run'];p=lambda t:d.datetime.fromisoformat(t.replace('Z','+00:00'));s=p(r.get('started_utc') or r['finished_utc']);print(L.hour,int((n-p(r['finished_utc'])).total_seconds()//3600),'yes' if (1<=L.hour<8) and (s<a or int(r.get('slots_left') or 0)>0) else 'no',s.astimezone(S).strftime('%d-%b-%H:%M'),a.strftime('%d-%b-%H:%M'),int(r.get('slots_left') or 0))" 2>/dev/null || echo "99 999 no unknown unknown 0")
           set -- $D; H=$1; AGE=$2; DUE=$3; LAST=$4; ANCHOR=$5; LEFT=$6
           echo "sydney hour $H | last run started $LAST | tonight's window opened $ANCHOR | slots left over $LEFT | due tonight: $DUE | hours since last finish: $AGE"
 
