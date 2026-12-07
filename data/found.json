@@ -3116,5 +3116,17 @@
   "stem": "BARINGS KBM",
   "suburb": "SYDNEY",
   "via": "API"
+ },
+ "704797400": {
+  "acn": "704797400",
+  "date": "2026-12-07",
+  "first_seen": "2026-12-07T08:49:31+00:00",
+  "in_register": false,
+  "name": "RC HOLDCO WA PTY LTD",
+  "role": "HOLDCO",
+  "state": "WA",
+  "stem": "RC WA",
+  "suburb": "HENDERSON",
+  "via": "API"
  }
 }
