@@ -3156,5 +3156,17 @@
   "stem": "RC WA",
   "suburb": "HENDERSON",
   "via": "API"
+ },
+ "704819812": {
+  "acn": "704819812",
+  "date": "2026-12-08",
+  "first_seen": "2026-12-08T19:46:46+00:00",
+  "in_register": false,
+  "name": "DT HOLDCO WA PTY LTD",
+  "role": "HOLDCO",
+  "state": "WA",
+  "stem": "DT WA",
+  "suburb": "HENDERSON",
+  "via": "API"
  }
 }
