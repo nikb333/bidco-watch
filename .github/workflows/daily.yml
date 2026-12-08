@@ -2,8 +2,8 @@ name: Daily ACN sweep
 
 on:
   schedule:
-    # One start a night inside a midnight-5am Sydney window, and another only if
-    # the previous one ran out of clock.
+    # One start per night, counted from 8pm Sydney, and another only if the
+    # previous one ran out of clock. There is deliberately NO hour window.
     #
     # The sweep is resumable by construction - it reads the checkpoint and queues
     # whatever is still outstanding - which matters because GitHub caps a hosted
@@ -92,22 +92,30 @@ jobs:
           # finish-to-start gap was 20.2 hours, and the sweep had wandered from
           # about 1am to about 7am.
           #
-          # So: sweep anywhere in the 00:00-04:59 Sydney window if no run has
-          # STARTED since midnight. A late firing still counts instead of missing
-          # its slot, exactly one run happens per night, and the time self-corrects
-          # after a short run or a dropped firing.
+          # So: sweep on the first firing where no run has STARTED since the most
+          # recent 8pm Sydney boundary. No hour window at all.
           #
-          # Why 00:00-04:59 and not a tight 00:00-02:59, when the ask was "between
-          # 12 and 3, never 8am"? Because the two pull opposite ways. A missed
-          # window is what produces an odd-hour start: the run falls through to the
-          # 26-hour backstop, which fires whenever the next firing lands, and that
-          # is exactly how 08:30 happened on 2 December. At the measured drop rate
-          # a three-hour window misses 5% of nights - about 18 backstop starts a
-          # year - while five hours misses 0.67%, about 2.5. Narrowing the window
-          # to the preferred hours would therefore cause MORE 8am starts, not
-          # fewer. Five hours keeps the common start inside the preferred range,
-          # since the first surviving firing normally lands within an hour of
-          # midnight, and makes the odd-hour case rare.
+          # The window idea was abandoned because the premise under it was wrong.
+          # It assumed GitHub drops a PERCENTAGE of firings, so asking more often
+          # would land more. It does not. Measured on this repo: an hourly cron
+          # delivered 13 firings in 6.7 days; raising it to every five minutes -
+          # twelve times the requests - delivered 13 firings in 4.2 days. GitHub
+          # caps this repo at roughly three and a half scheduled firings a day
+          # whatever the cron says, and places them at arbitrary hours.
+          #
+          # Against ~3.5 firings a day, ANY window is a lottery: eight hours of
+          # window catches one only 69% of nights, and the other 31% fall through
+          # to the 26-hour backstop and run at a random hour the next afternoon.
+          # Dropping the window and counting from 8pm instead meets the 7am
+          # deadline just as often - 69%, since that is purely the chance a firing
+          # lands in the eight hours a three-hour sweep needs - while guaranteeing
+          # the sweep runs EVERY day rather than two nights in three. On the
+          # nights it is late it sweeps at the next firing rather than waiting for
+          # the backstop.
+          #
+          # 8pm rather than midnight because ASIC has finished issuing for the day
+          # by then, so an evening start loses no freshness and buys four more
+          # hours of runway before 7am.
           # slots_left > 0 means the last run hit its budget with work still
           # queued, so it resumes on the very next firing rather than waiting.
           #
@@ -118,9 +126,9 @@ jobs:
           # terminator. The fallback is "no", not "yes": if state.json is
           # unreadable the 999 lands on the backstop and sweeps once, rather than
           # every firing sweeping and hammering the vendor API.
-          D=$(python3 -c "import json,datetime as d;from zoneinfo import ZoneInfo;S=ZoneInfo('Australia/Sydney');n=d.datetime.now(d.timezone.utc);L=n.astimezone(S);a=L.replace(hour=0,minute=0,second=0,microsecond=0);r=json.load(open('data/state.json'))['last_run'];p=lambda t:d.datetime.fromisoformat(t.replace('Z','+00:00'));s=p(r.get('started_utc') or r['finished_utc']);print(L.hour,int((n-p(r['finished_utc'])).total_seconds()//3600),'yes' if L.hour<5 and (s<a or int(r.get('slots_left') or 0)>0) else 'no',s.astimezone(S).strftime('%d-%b-%H:%M'),a.strftime('%d-%b-%H:%M'),int(r.get('slots_left') or 0))" 2>/dev/null || echo "99 999 no unknown unknown 0")
+          D=$(python3 -c "import json,datetime as d;from zoneinfo import ZoneInfo;S=ZoneInfo('Australia/Sydney');n=d.datetime.now(d.timezone.utc);L=n.astimezone(S);a=L.replace(hour=20,minute=0,second=0,microsecond=0)-d.timedelta(days=0 if L.hour>=20 else 1);r=json.load(open('data/state.json'))['last_run'];p=lambda t:d.datetime.fromisoformat(t.replace('Z','+00:00'));s=p(r.get('started_utc') or r['finished_utc']);print(L.hour,int((n-p(r['finished_utc'])).total_seconds()//3600),'yes' if (s<a or int(r.get('slots_left') or 0)>0) else 'no',s.astimezone(S).strftime('%d-%b-%H:%M'),a.strftime('%d-%b-%H:%M'),int(r.get('slots_left') or 0))" 2>/dev/null || echo "99 999 no unknown unknown 0")
           set -- $D; H=$1; AGE=$2; DUE=$3; LAST=$4; ANCHOR=$5; LEFT=$6
-          echo "sydney hour $H | last run started $LAST | tonight's window opened $ANCHOR | slots left over $LEFT | due tonight: $DUE | hours since last finish: $AGE"
+          echo "sydney hour $H | last run started $LAST | tonight counts from $ANCHOR | slots left over $LEFT | due tonight: $DUE | hours since last finish: $AGE"
 
           if [ "${{ github.event_name }}" != "schedule" ]; then
             echo "manual run"; echo "skip=false" >> "$GITHUB_OUTPUT"
