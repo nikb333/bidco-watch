@@ -3180,5 +3180,65 @@
   "stem": "CRIMSAFE",
   "suburb": "BELROSE",
   "via": "API"
+ },
+ "704858033": {
+  "acn": "704858033",
+  "date": "2026-12-09",
+  "first_seen": "2026-12-09T13:00:17+00:00",
+  "in_register": false,
+  "name": "FIRE PROTECTION HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "NSW",
+  "stem": "FIRE PROTECTION",
+  "suburb": "SYDNEY",
+  "via": "API"
+ },
+ "704858739": {
+  "acn": "704858739",
+  "date": "2026-12-09",
+  "first_seen": "2026-12-09T13:00:17+00:00",
+  "in_register": false,
+  "name": "FIRE PROTECTION FINCO PTY LTD",
+  "role": "FINCO",
+  "state": "NSW",
+  "stem": "FIRE PROTECTION",
+  "suburb": "SYDNEY",
+  "via": "API"
+ },
+ "704860300": {
+  "acn": "704860300",
+  "date": "2026-12-09",
+  "first_seen": "2026-12-09T13:00:17+00:00",
+  "in_register": false,
+  "name": "FIRE PROTECTION BIDCO PTY LTD",
+  "role": "BIDCO",
+  "state": "NSW",
+  "stem": "FIRE PROTECTION",
+  "suburb": "SYDNEY",
+  "via": "API"
+ },
+ "704860346": {
+  "acn": "704860346",
+  "date": "2026-12-09",
+  "first_seen": "2026-12-09T13:00:17+00:00",
+  "in_register": false,
+  "name": "WINDY PLAINS FINCO PTY LTD",
+  "role": "FINCO",
+  "state": "NSW",
+  "stem": "WINDY PLAINS",
+  "suburb": "SYDNEY",
+  "via": "API"
+ },
+ "704871465": {
+  "acn": "704871465",
+  "date": "2026-12-09",
+  "first_seen": "2026-12-09T13:00:17+00:00",
+  "in_register": false,
+  "name": "ALLIED HOLD CO PTY LTD",
+  "role": "HOLDCO",
+  "state": "WA",
+  "stem": "ALLIED",
+  "suburb": "WANGARA",
+  "via": "API"
  }
 }
