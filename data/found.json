@@ -3168,5 +3168,17 @@
   "stem": "DT WA",
   "suburb": "HENDERSON",
   "via": "API"
+ },
+ "704847129": {
+  "acn": "704847129",
+  "date": "2026-12-09",
+  "first_seen": "2026-12-08T23:53:36+00:00",
+  "in_register": false,
+  "name": "CRIMSAFE AUSTRALIA HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "NSW",
+  "stem": "CRIMSAFE",
+  "suburb": "BELROSE",
+  "via": "API"
  }
 }
