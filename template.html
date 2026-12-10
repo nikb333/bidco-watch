@@ -349,8 +349,27 @@ function toDate(i){if(!i)return null;
 function minsSince(i){const d=toDate(i);return d?(Date.now()-d)/6e4:Infinity}
 function hhmm(mins){const h=Math.floor(mins/60),m=Math.round(mins%60);
   return h? h+'h '+String(m).padStart(2,'0')+'m' : m+'m'}
-function when(i){const d=toDate(i);
-  return d?d.toLocaleString('en-AU',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):(i||'—')}
+// Render in SYDNEY, always - never the viewer's own timezone.
+//
+// toLocaleString('en-AU', ...) formats in Australian STYLE but in whatever zone
+// the viewing device reports, which is not the same thing. On a device set to
+// UTC this page showed last night's 02:38 AEDT finish as "10 Dec, 03:38 pm" -
+// the right instant, the wrong day, and it read as a sweep that had not run.
+// Every ACN in here is an Australian registration and every deadline is a
+// Sydney one, so the zone is pinned and stamped on each time rather than
+// inherited from whoever happens to be looking.
+const TZ = 'Australia/Sydney';
+function tzAbbr(d){
+  try { return new Intl.DateTimeFormat('en-AU',{timeZone:TZ,timeZoneName:'short'})
+    .formatToParts(d).find(p=>p.type==='timeZoneName').value; }
+  catch(e) { return 'AEDT'; }
+}
+function when(i){const d=toDate(i); if(!d)return i||'—';
+  // Weekday and 24-hour clock on purpose: "03:38 pm" with no day name is
+  // exactly what was misread.
+  return d.toLocaleString('en-AU',{timeZone:TZ,weekday:'short',day:'numeric',
+    month:'short',hour:'2-digit',minute:'2-digit',hour12:false})
+    .replace(/,/g,'') + ' ' + tzAbbr(d);}
 
 // How long ago, in words. An absolute date alone does not read as stale: a stack
 // found on 25 November and one found overnight looked identical on this page,
