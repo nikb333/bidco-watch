@@ -3240,5 +3240,17 @@
   "stem": "ALLIED",
   "suburb": "WANGARA",
   "via": "API"
+ },
+ "704882173": {
+  "acn": "704882173",
+  "date": "2026-12-10",
+  "first_seen": "2026-12-10T13:00:16+00:00",
+  "in_register": false,
+  "name": "GEOS HOLD CO PTY LTD",
+  "role": "HOLDCO",
+  "state": "VIC",
+  "stem": "GEOS",
+  "suburb": "MELBOURNE",
+  "via": "API"
  }
 }
