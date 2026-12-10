@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T14:11:25+00:00",
+ "generated_utc": "2026-12-10T18:52:00+00:00",
  "dataset": "company_202612.zip",
  "source_modified": "2026-12-07T13:55:13.379447",
  "window_days": 180,
@@ -6998,57 +6998,12 @@
    "in_stack": false,
    "stack_has_bidco": false,
    "is_bidco": false
-  },
-  {
-   "acn": "699018061",
-   "name": "EUREKA CONCRETE AND QUARRIES PTY LTD",
-   "date": "12/06/2026",
-   "role": "",
-   "state": "",
-   "abn": true,
-   "status": "REGD",
-   "stem": "EUREKA CONCRETE AND QUARRIES",
-   "in_stack": false,
-   "stack_has_bidco": false,
-   "is_bidco": false
-  },
-  {
-   "acn": "699013306",
-   "name": "PST HOLD CO PTY LTD",
-   "date": "12/06/2026",
-   "role": "HOLDCO",
-   "state": "",
-   "abn": true,
-   "status": "REGD",
-   "stem": "PST",
-   "in_stack": false,
-   "stack_has_bidco": false,
-   "is_bidco": false
-  },
-  {
-   "acn": "699010832",
-   "name": "ROCK HOLDCO PTY LTD",
-   "date": "12/06/2026",
-   "role": "HOLDCO",
-   "state": "",
-   "abn": true,
-   "status": "REGD",
-   "stem": "ROCK",
-   "in_stack": false,
-   "stack_has_bidco": false,
-   "is_bidco": false
   }
  ],
  "bidcos": 72,
  "stacks": 74,
  "stacks_without_bidco": 24,
  "renamed": [
-  {
-   "acn": "699018061",
-   "was": "EUREKA NEWCO PTY LTD",
-   "now": "EUREKA CONCRETE AND QUARRIES PTY LTD",
-   "since": "31/07/2026"
-  },
   {
    "acn": "700884859",
    "was": "PHOTON BIDCO PTY LTD",
@@ -7105,41 +7060,12 @@
   }
  ],
  "reconciliation": {
-  "covered_from_acn": "703323522",
-  "judged": 138,
-  "found_by_daily": 138,
+  "covered_from_acn": "703337517",
+  "judged": 137,
+  "found_by_daily": 137,
   "missed_by_daily": [],
   "recall_pct": 100.0
  },
- "ledger_crossed": [
-  "LGS HOLDCO PTY LTD",
-  "OA PORTFOLIO FINCO1 PTY LTD",
-  "QFAB FINCO PTY LTD",
-  "FITZHENRY HOLDCO PTY LTD",
-  "AVID IC FINCO HOLDINGS PTY LTD",
-  "OJERDE HOLDCO PTY LTD",
-  "AVID IC FINCO PTY LTD",
-  "LEGACY ESTATE HOLD CO PTY LTD",
-  "CM HOLDCO WA PTY LTD",
-  "DPI BID CO PTY LTD",
-  "RUGBY HOLDCO PTY LTD",
-  "RUGBY BIDCO PTY LTD",
-  "EPIC TOPCO PTY LTD",
-  "GRAYSTONE PRIVATE HOLDCO PTY LTD",
-  "EPIC HOLDCO PTY LTD",
-  "GRAYSTONE PRIVATE BIDCO PTY LTD",
-  "EPIC MIDCO PTY LTD",
-  "EPIC FINCO PTY LTD",
-  "EPIC BIDCO PTY LTD",
-  "BARINGS MARINA AU FINCO PTY LTD",
-  "VELOCITY VENTURE HOLDCO PTY LTD",
-  "JPPF ROWE BOND CO PTY LTD",
-  "CEDAR PACIFIC KINGSFORD FINCO PTY LTD",
-  "MPB HOLDCO PTY LTD",
-  "QIII DC HOLDCO PTY LTD",
-  "CAMBRIDGE HOLD CO PTY LTD",
-  "CQI LAND HOLDCO PTY LTD",
-  "BARINGS MIDCO KBM PTY LTD"
- ],
- "ledger_waiting": 1
+ "ledger_crossed": [],
+ "ledger_waiting": 9
 }
