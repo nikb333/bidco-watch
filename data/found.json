@@ -3252,5 +3252,17 @@
   "stem": "GEOS",
   "suburb": "MELBOURNE",
   "via": "API"
+ },
+ "704984109": {
+  "acn": "704984109",
+  "date": "2026-12-14",
+  "first_seen": "2026-12-14T13:00:20+00:00",
+  "in_register": false,
+  "name": "IPS BIDCO PTY LTD",
+  "role": "BIDCO",
+  "state": "SA",
+  "stem": "IPS",
+  "suburb": "GILBERTON",
+  "via": "API"
  }
 }
