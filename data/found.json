@@ -3264,5 +3264,65 @@
   "stem": "IPS",
   "suburb": "GILBERTON",
   "via": "API"
+ },
+ "705002464": {
+  "acn": "705002464",
+  "date": "2026-12-15",
+  "first_seen": "2026-12-15T12:54:06+00:00",
+  "in_register": false,
+  "name": "TETRIS PRIVATE PLACEMENTS HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "VIC",
+  "stem": "TETRIS PRIVATE PLACEMENTS",
+  "suburb": "MELBOURNE",
+  "via": "API"
+ },
+ "705016637": {
+  "acn": "705016637",
+  "date": "2026-12-15",
+  "first_seen": "2026-12-15T12:54:06+00:00",
+  "in_register": false,
+  "name": "HERMES TOPCO PTY LTD",
+  "role": "TOPCO",
+  "state": "NSW",
+  "stem": "HERMES",
+  "suburb": "DARLINGHURST",
+  "via": "API"
+ },
+ "705018506": {
+  "acn": "705018506",
+  "date": "2026-12-15",
+  "first_seen": "2026-12-15T12:54:06+00:00",
+  "in_register": false,
+  "name": "HERMES HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "NSW",
+  "stem": "HERMES",
+  "suburb": "DARLINGHURST",
+  "via": "API"
+ },
+ "705020373": {
+  "acn": "705020373",
+  "date": "2026-12-15",
+  "first_seen": "2026-12-15T12:54:06+00:00",
+  "in_register": false,
+  "name": "HERMES MIDCO PTY LTD",
+  "role": "MIDCO",
+  "state": "NSW",
+  "stem": "HERMES",
+  "suburb": "DARLINGHURST",
+  "via": "API"
+ },
+ "705020962": {
+  "acn": "705020962",
+  "date": "2026-12-15",
+  "first_seen": "2026-12-15T12:54:06+00:00",
+  "in_register": false,
+  "name": "HERMES BIDCO PTY LTD",
+  "role": "BIDCO",
+  "state": "NSW",
+  "stem": "HERMES",
+  "suburb": "DARLINGHURST",
+  "via": "API"
  }
 }
