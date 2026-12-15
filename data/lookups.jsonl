@@ -81195,7 +81195,7 @@
 {"acn": "704793500", "d": {"name": "INDI & CO GROUP", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704793519", "d": null, "r": 1}
 {"acn": "704793528", "d": {"name": "LITERACY WITH NAT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704793537", "d": null}
+{"acn": "704793537", "d": null, "r": 1}
 {"acn": "704793546", "d": {"name": "THE SAUNA MUSE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704793555", "d": {"name": "COLLAGAROO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704793564", "d": {"name": "SPICY CORNER CAFE & LUNCHBAR", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
@@ -81204,7 +81204,7 @@
 {"acn": "704793591", "d": {"name": "DM WORKFORCE HIRE PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "WILLIAMSTOWN 3016 VIC", "suburb": "WILLIAMSTOWN", "postcode": "3016", "state": "VIC"}, {"type": "Principal Place of business", "address": "WILLIAMSTOWN 3016 VIC", "suburb": "WILLIAMSTOWN", "postcode": "3016", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704793608", "d": {"name": "TIPPER SISTERS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704793617", "d": {"name": "ELEVATE HER HEALTH", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704793626", "d": null}
+{"acn": "704793626", "d": null, "r": 1}
 {"acn": "704793635", "d": {"name": "CHARITY AUSTRALIA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704793644", "d": {"name": "STREAM OF DEAN", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704793653", "d": {"name": "WARDZTREES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
@@ -81217,30 +81217,30 @@
 {"acn": "704793724", "d": {"name": "FARANTO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704793733", "d": {"name": "ASF ESTATE PTY LIMITED", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "NORTH STRATHFIELD 2137 NSW", "suburb": "NORTH STRATHFIELD", "postcode": "2137", "state": "NSW"}, {"type": "Principal Place of business", "address": "FORESTVILLE 2087 NSW", "suburb": "FORESTVILLE", "postcode": "2087", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704793742", "d": {"name": "ELLANGOWAN GROUP", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704793751", "d": null}
+{"acn": "704793751", "d": null, "r": 1}
 {"acn": "704793760", "d": {"name": "DELATITE PROPERTY CARE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704793779", "d": {"name": "BLACKHILL ESTATE MACEDON RANGES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704793788", "d": null}
+{"acn": "704793788", "d": null, "r": 1}
 {"acn": "704793797", "d": {"name": "RUSSELL JAMES LLOYD PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Superannuation Trustee Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "COOLUM BEACH 4573 QLD", "suburb": "COOLUM BEACH", "postcode": "4573", "state": "QLD"}, {"type": "Principal Place of business", "address": "COOLUM BEACH 4573 QLD", "suburb": "COOLUM BEACH", "postcode": "4573", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704793804", "d": {"name": "KINGMANN HOLDINGS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "SA", "addresses": [{"type": "Registered Office", "address": "WAYVILLE 5034 SA", "suburb": "WAYVILLE", "postcode": "5034", "state": "SA"}, {"type": "Principal Place of business", "address": "STIRLING 5152 SA", "suburb": "STIRLING", "postcode": "5152", "state": "SA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704793813", "d": {"name": "NEON HAIR AND BEAUTY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704793822", "d": {"name": "KES ALBURY PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "ALBURY 2640 NSW", "suburb": "ALBURY", "postcode": "2640", "state": "NSW"}, {"type": "Principal Place of business", "address": "WEST WODONGA 3690 VIC", "suburb": "WEST WODONGA", "postcode": "3690", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704793831", "d": {"name": "AYUS HEALTH PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "BRISBANE CITY 4000 QLD", "suburb": "BRISBANE CITY", "postcode": "4000", "state": "QLD"}, {"type": "Principal Place of business", "address": "PADDINGTON 4064 QLD", "suburb": "PADDINGTON", "postcode": "4064", "state": "QLD"}], "registrationDate": "2026-12-07"}}
-{"acn": "704793840", "d": null}
+{"acn": "704793840", "d": null, "r": 1}
 {"acn": "704793859", "d": {"name": "VEYA ADVISORY PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "BALLARAT 3350 VIC", "suburb": "BALLARAT", "postcode": "3350", "state": "VIC"}, {"type": "Principal Place of business", "address": "ALFREDTON 3350 VIC", "suburb": "ALFREDTON", "postcode": "3350", "state": "VIC"}], "registrationDate": "2026-12-07"}}
-{"acn": "704793868", "d": null}
+{"acn": "704793868", "d": null, "r": 1}
 {"acn": "704793877", "d": {"name": "TAVOLA BAR RESTAURANT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704793886", "d": {"name": "BRIGHT BEGINNINGS COLLECTIVE PTY. LTD.", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "WALLAN 3756 VIC", "suburb": "WALLAN", "postcode": "3756", "state": "VIC"}, {"type": "Principal Place of business", "address": "WALLAN 3756 VIC", "suburb": "WALLAN", "postcode": "3756", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704793895", "d": {"name": "LAUGH 4 LIFE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704793902", "d": {"name": "HIMALAYAN TANDOOR & CURRY HOUSE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704793911", "d": null}
+{"acn": "704793911", "d": null, "r": 1}
 {"acn": "704793920", "d": {"name": "HAMILTON PROPERTY GROUP PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "SA", "addresses": [{"type": "Registered Office", "address": "ANGLE VALE 5117 SA", "suburb": "ANGLE VALE", "postcode": "5117", "state": "SA"}, {"type": "Principal Place of business", "address": "ANGLE VALE 5117 SA", "suburb": "ANGLE VALE", "postcode": "5117", "state": "SA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704793939", "d": {"name": "RED BEAR IN-HOME LEARNING & CARE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704793948", "d": {"name": "BROOKFIELD CORPORATION LTD.", "type": "Nonc", "class": "-", "subClass": "-", "status": "Not Registered-Organisations Of Type 'Nonc','Nret'", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704793957", "d": {"name": "ELLANGOWAN GROUP", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704793966", "d": null}
+{"acn": "704793966", "d": null, "r": 1}
 {"acn": "704793975", "d": {"name": "PROSPERA VI SMSF PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Superannuation Trustee Proprietary Company", "status": "Registered", "incorporationState": "TAS", "addresses": [{"type": "Registered Office", "address": "LAUNCESTON 7250 TAS", "suburb": "LAUNCESTON", "postcode": "7250", "state": "TAS"}, {"type": "Principal Place of business", "address": "SOUTH LAUNCESTON 7249 TAS", "suburb": "SOUTH LAUNCESTON", "postcode": "7249", "state": "TAS"}], "registrationDate": "2026-12-07"}}
-{"acn": "704793984", "d": null}
+{"acn": "704793984", "d": null, "r": 1}
 {"acn": "704793993", "d": {"name": "AMAIRA 2113 PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "CLYDE NORTH 3978 VIC", "suburb": "CLYDE NORTH", "postcode": "3978", "state": "VIC"}, {"type": "Principal Place of business", "address": "CLYDE NORTH 3978 VIC", "suburb": "CLYDE NORTH", "postcode": "3978", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794007", "d": {"name": "C & T REVIVAL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704794016", "d": {"name": "DEY AESTHETICS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "ROSSMOYNE 6148 WA", "suburb": "ROSSMOYNE", "postcode": "6148", "state": "WA"}, {"type": "Principal Place of business", "address": "ROSSMOYNE 6148 WA", "suburb": "ROSSMOYNE", "postcode": "6148", "state": "WA"}], "registrationDate": "2026-12-07"}}
@@ -81253,52 +81253,52 @@
 {"acn": "704794089", "d": {"name": "DOUG AI", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704794098", "d": {"name": "ORANGE VENTURES GMBH", "type": "Nonc", "class": "-", "subClass": "-", "status": "Not Registered-Organisations Of Type 'Nonc','Nret'", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704794105", "d": {"name": "RE'ADORE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704794114", "d": null}
-{"acn": "704794123", "d": null}
+{"acn": "704794114", "d": null, "r": 1}
+{"acn": "704794123", "d": null, "r": 1}
 {"acn": "704794132", "d": {"name": "G2G ADVISORY PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "WILLIAMS LANDING 3027 VIC", "suburb": "WILLIAMS LANDING", "postcode": "3027", "state": "VIC"}, {"type": "Principal Place of business", "address": "WILLIAMS LANDING 3027 VIC", "suburb": "WILLIAMS LANDING", "postcode": "3027", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794141", "d": {"name": "G2G ADVISORY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704794150", "d": {"name": "THE ANXIETY AUDIT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704794169", "d": {"name": "NURTURED EARTH", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704794178", "d": {"name": "BROOKFIELD CORPORATION LTD.", "type": "Nonc", "class": "-", "subClass": "-", "status": "Not Registered-Organisations Of Type 'Nonc','Nret'", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704794187", "d": null}
+{"acn": "704794187", "d": null, "r": 1}
 {"acn": "704794196", "d": {"name": "CLEANING BY JANE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704794203", "d": null}
+{"acn": "704794203", "d": null, "r": 1}
 {"acn": "704794212", "d": {"name": "AVIORA GLOBAL PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "GLEN WAVERLEY 3150 VIC", "suburb": "GLEN WAVERLEY", "postcode": "3150", "state": "VIC"}, {"type": "Principal Place of business", "address": "GLEN WAVERLEY 3150 VIC", "suburb": "GLEN WAVERLEY", "postcode": "3150", "state": "VIC"}], "registrationDate": "2026-12-07"}}
-{"acn": "704794221", "d": null}
+{"acn": "704794221", "d": null, "r": 1}
 {"acn": "704794230", "d": {"name": "LUOY AG INVESTMENTS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "BATHURST 2795 NSW", "suburb": "BATHURST", "postcode": "2795", "state": "NSW"}, {"type": "Principal Place of business", "address": "LARRAS LEE 2866 NSW", "suburb": "LARRAS LEE", "postcode": "2866", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794249", "d": {"name": "DART AG SERVICES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704794258", "d": null}
+{"acn": "704794258", "d": null, "r": 1}
 {"acn": "704794267", "d": {"name": "SP GROUP CONSTRUCTIONS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "WOLLERT 3750 VIC", "suburb": "WOLLERT", "postcode": "3750", "state": "VIC"}, {"type": "Principal Place of business", "address": "WOLLERT 3750 VIC", "suburb": "WOLLERT", "postcode": "3750", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794276", "d": {"name": "ROCKTON NQ PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "NORTH WARD 4810 QLD", "suburb": "NORTH WARD", "postcode": "4810", "state": "QLD"}, {"type": "Principal Place of business", "address": "NORTH WARD 4810 QLD", "suburb": "NORTH WARD", "postcode": "4810", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794285", "d": {"name": "DN COMPLETE PROPERTY SOLUTIONS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704794294", "d": {"name": "REXRAE ENTERPRISES PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "TOOWOOMBA CITY 4350 QLD", "suburb": "TOOWOOMBA CITY", "postcode": "4350", "state": "QLD"}, {"type": "Principal Place of business", "address": "RANGEVILLE 4350 QLD", "suburb": "RANGEVILLE", "postcode": "4350", "state": "QLD"}], "registrationDate": "2026-12-07"}}
-{"acn": "704794301", "d": null}
+{"acn": "704794301", "d": null, "r": 1}
 {"acn": "704794310", "d": {"name": "PREVAIL PSYCHOLOGY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704794329", "d": {"name": "REDDOG AVIATION", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704794338", "d": {"name": "GREEN ROOM CARPENTRY AND BUILDING PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "SUSSEX INLET 2540 NSW", "suburb": "SUSSEX INLET", "postcode": "2540", "state": "NSW"}, {"type": "Principal Place of business", "address": "SUSSEX INLET 2540 NSW", "suburb": "SUSSEX INLET", "postcode": "2540", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704794347", "d": null}
-{"acn": "704794356", "d": null}
+{"acn": "704794347", "d": null, "r": 1}
+{"acn": "704794356", "d": null, "r": 1}
 {"acn": "704794365", "d": {"name": "GHOLIA TRANSPORT PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "STRATHTULLOH 3338 VIC", "suburb": "STRATHTULLOH", "postcode": "3338", "state": "VIC"}, {"type": "Principal Place of business", "address": "STRATHTULLOH 3338 VIC", "suburb": "STRATHTULLOH", "postcode": "3338", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794374", "d": {"name": "MINIDINE PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "SA", "addresses": [{"type": "Registered Office", "address": "WAYVILLE 5034 SA", "suburb": "WAYVILLE", "postcode": "5034", "state": "SA"}, {"type": "Principal Place of business", "address": "WAYVILLE 5034 SA", "suburb": "WAYVILLE", "postcode": "5034", "state": "SA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794383", "d": {"name": "KEYWEE PROPERTIES 2 PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "ASCOT 3551 VIC", "suburb": "ASCOT", "postcode": "3551", "state": "VIC"}, {"type": "Principal Place of business", "address": "ASCOT 3551 VIC", "suburb": "ASCOT", "postcode": "3551", "state": "VIC"}], "registrationDate": "2026-12-07"}}
-{"acn": "704794392", "d": null}
-{"acn": "704794409", "d": null}
+{"acn": "704794392", "d": null, "r": 1}
+{"acn": "704794409", "d": null, "r": 1}
 {"acn": "704794418", "d": {"name": "SIRENE CARRUM DOWNS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "MELBOURNE 3000 VIC", "suburb": "MELBOURNE", "postcode": "3000", "state": "VIC"}, {"type": "Principal Place of business", "address": "MELBOURNE 3004 VIC", "suburb": "MELBOURNE", "postcode": "3004", "state": "VIC"}], "registrationDate": "2026-12-07"}}
-{"acn": "704794427", "d": null}
+{"acn": "704794427", "d": null, "r": 1}
 {"acn": "704794436", "d": {"name": "REVIVE POINT SOLUTION PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "SCHOFIELDS 2762 NSW", "suburb": "SCHOFIELDS", "postcode": "2762", "state": "NSW"}, {"type": "Principal Place of business", "address": "SCHOFIELDS 2762 NSW", "suburb": "SCHOFIELDS", "postcode": "2762", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794445", "d": {"name": "EDGEPRO ANALYTICS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704794454", "d": {"name": "DTS MOBILE MECHANIC", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704794463", "d": null}
+{"acn": "704794463", "d": null, "r": 1}
 {"acn": "704794472", "d": {"name": "THE ONSIDE COLLECTIVE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704794481", "d": null}
+{"acn": "704794481", "d": null, "r": 1}
 {"acn": "704794490", "d": {"name": "EVERGREEN INSULATION SOLUTIONS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "ACT", "addresses": [{"type": "Registered Office", "address": "FORDE 2914 ACT", "suburb": "FORDE", "postcode": "2914", "state": "ACT"}, {"type": "Principal Place of business", "address": "FORDE 2914 ACT", "suburb": "FORDE", "postcode": "2914", "state": "ACT"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794507", "d": {"name": "BROADACRES HOUSE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704794516", "d": null}
+{"acn": "704794516", "d": null, "r": 1}
 {"acn": "704794525", "d": {"name": "EVERYDAY LIFE SUPPORT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704794534", "d": {"name": "EMPOWERED DISABILITY CARE PTY. LTD.", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "TACOMA 2259 NSW", "suburb": "TACOMA", "postcode": "2259", "state": "NSW"}, {"type": "Principal Place of business", "address": "TACOMA 2259 NSW", "suburb": "TACOMA", "postcode": "2259", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794543", "d": {"name": "PURPLE HEART HEALING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704794552", "d": {"name": "STUMPS DOWN UNDER", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704794561", "d": null}
+{"acn": "704794561", "d": null, "r": 1}
 {"acn": "704794570", "d": {"name": "JCG ADVISORY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704794589", "d": {"name": "TAREE CRAFT COTTAGE AND CAFE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704794598", "d": {"name": "DORWARD CONTRACTING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
@@ -81306,23 +81306,23 @@
 {"acn": "704794614", "d": {"name": "BALLINA BYRON ISLANDER RESORT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704794623", "d": {"name": "KONSTRUCTED PRO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704794632", "d": {"name": "KOVA PRO PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "BRACKEN RIDGE 4017 QLD", "suburb": "BRACKEN RIDGE", "postcode": "4017", "state": "QLD"}, {"type": "Principal Place of business", "address": "BRACKEN RIDGE 4017 QLD", "suburb": "BRACKEN RIDGE", "postcode": "4017", "state": "QLD"}], "registrationDate": "2026-12-07"}}
-{"acn": "704794641", "d": null}
+{"acn": "704794641", "d": null, "r": 1}
 {"acn": "704794650", "d": {"name": "FOLIOGRASP", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704794669", "d": null}
+{"acn": "704794669", "d": null, "r": 1}
 {"acn": "704794678", "d": {"name": "MLT PROPERTY SERVICES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704794687", "d": null}
+{"acn": "704794687", "d": null, "r": 1}
 {"acn": "704794696", "d": {"name": "CHINA BUILD ADVISORY PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "BUNBURY 6230 WA", "suburb": "BUNBURY", "postcode": "6230", "state": "WA"}, {"type": "Principal Place of business", "address": "EAST PERTH 6004 WA", "suburb": "EAST PERTH", "postcode": "6004", "state": "WA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794703", "d": {"name": "G&L CARE PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "WATTLE GROVE 6107 WA", "suburb": "WATTLE GROVE", "postcode": "6107", "state": "WA"}, {"type": "Principal Place of business", "address": "WATTLE GROVE 6107 WA", "suburb": "WATTLE GROVE", "postcode": "6107", "state": "WA"}], "registrationDate": "2026-12-07"}}
-{"acn": "704794712", "d": null}
+{"acn": "704794712", "d": null, "r": 1}
 {"acn": "704794721", "d": {"name": "HH OMNI HOLDINGS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "FORTITUDE VALLEY 4006 QLD", "suburb": "FORTITUDE VALLEY", "postcode": "4006", "state": "QLD"}, {"type": "Principal Place of business", "address": "LOGANHOLME 4129 QLD", "suburb": "LOGANHOLME", "postcode": "4129", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794730", "d": {"name": "SALUTE FUNCTION CENTRE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704794749", "d": {"name": "ALC002 PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "SYDNEY 2000 NSW", "suburb": "SYDNEY", "postcode": "2000", "state": "NSW"}, {"type": "Principal Place of business", "address": "SYDNEY 2000 NSW", "suburb": "SYDNEY", "postcode": "2000", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794758", "d": {"name": "THE DOG PLACE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704794767", "d": null}
-{"acn": "704794776", "d": null}
+{"acn": "704794767", "d": null, "r": 1}
+{"acn": "704794776", "d": null, "r": 1}
 {"acn": "704794785", "d": {"name": "SK SCAFFOLD SOLUTIONS PTY. LTD.", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "CAMERON PARK 2285 NSW", "suburb": "CAMERON PARK", "postcode": "2285", "state": "NSW"}, {"type": "Principal Place of business", "address": "CAMERON PARK 2285 NSW", "suburb": "CAMERON PARK", "postcode": "2285", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704794794", "d": null}
-{"acn": "704794801", "d": null}
+{"acn": "704794794", "d": null, "r": 1}
+{"acn": "704794801", "d": null, "r": 1}
 {"acn": "704794810", "d": {"name": "MXB GROUP", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704794829", "d": {"name": "TEAM 58 BOXING INC.", "type": "Associations", "class": "-", "subClass": "-", "status": "Pending", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704794838", "d": {"name": "BLUE SKIES FILMS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
@@ -81330,25 +81330,25 @@
 {"acn": "704794856", "d": {"name": "PANCRO (HANGZHOU) PHARMACEUTICAL CONSULTING CO., LTD.", "type": "Nonc", "class": "-", "subClass": "-", "status": "Not Registered-Organisations Of Type 'Nonc','Nret'", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704794865", "d": {"name": "PANCRO (HANGZHOU) PHARMACEUTICAL CONSULTING CO., LTD.", "type": "Nonc", "class": "-", "subClass": "-", "status": "Not Registered-Organisations Of Type 'Nonc','Nret'", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704794874", "d": {"name": "LINGYEN MOUNTAIN TEMPLE (AUSTRALIA)", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704794883", "d": null}
+{"acn": "704794883", "d": null, "r": 1}
 {"acn": "704794892", "d": {"name": "NO LIMITS CIVIL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704794909", "d": null}
+{"acn": "704794909", "d": null, "r": 1}
 {"acn": "704794918", "d": {"name": "A.C.N. 704 794 918 PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "MIDDLE DURAL 2158 NSW", "suburb": "MIDDLE DURAL", "postcode": "2158", "state": "NSW"}, {"type": "Principal Place of business", "address": "MIDDLE DURAL 2158 NSW", "suburb": "MIDDLE DURAL", "postcode": "2158", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794927", "d": {"name": "TRAI THIZZ MUSIC", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704794936", "d": null}
-{"acn": "704794945", "d": null}
+{"acn": "704794936", "d": null, "r": 1}
+{"acn": "704794945", "d": null, "r": 1}
 {"acn": "704794954", "d": {"name": "GYANUNIVERSE PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "KEYSBOROUGH 3173 VIC", "suburb": "KEYSBOROUGH", "postcode": "3173", "state": "VIC"}, {"type": "Principal Place of business", "address": "KEYSBOROUGH 3173 VIC", "suburb": "KEYSBOROUGH", "postcode": "3173", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794963", "d": {"name": "ROXY'S WILDLIFE PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "BUNDALL 4217 QLD", "suburb": "BUNDALL", "postcode": "4217", "state": "QLD"}, {"type": "Principal Place of business", "address": "SOUTHPORT 4215 QLD", "suburb": "SOUTHPORT", "postcode": "4215", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794972", "d": {"name": "NEWSORA PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "MOUNT WAVERLEY 3149 VIC", "suburb": "MOUNT WAVERLEY", "postcode": "3149", "state": "VIC"}, {"type": "Principal Place of business", "address": "MOUNT WAVERLEY 3149 VIC", "suburb": "MOUNT WAVERLEY", "postcode": "3149", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704794981", "d": {"name": "QWERTY CLEANING CO.", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704794990", "d": {"name": "VIK CAR RENTALS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "TARNEIT 3029 VIC", "suburb": "TARNEIT", "postcode": "3029", "state": "VIC"}, {"type": "Principal Place of business", "address": "TARNEIT 3029 VIC", "suburb": "TARNEIT", "postcode": "3029", "state": "VIC"}], "registrationDate": "2026-12-07"}}
-{"acn": "704795004", "d": null}
-{"acn": "704795013", "d": null}
+{"acn": "704795004", "d": null, "r": 1}
+{"acn": "704795013", "d": null, "r": 1}
 {"acn": "704795022", "d": {"name": "OSMAN MOBILE SOLUTIONS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "WILLIAMS LANDING 3027 VIC", "suburb": "WILLIAMS LANDING", "postcode": "3027", "state": "VIC"}, {"type": "Principal Place of business", "address": "WILLIAMS LANDING 3027 VIC", "suburb": "WILLIAMS LANDING", "postcode": "3027", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795031", "d": {"name": "HULL AGRICULTURAL SOLUTIONS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704795040", "d": {"name": "NURTURED EARTH ORGANICS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704795059", "d": {"name": "GREEK PIZZA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704795068", "d": null}
+{"acn": "704795068", "d": null, "r": 1}
 {"acn": "704795077", "d": {"name": "FAMILY COURT ACCOUNTABILITY NETWORK (FCAN)", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704795086", "d": {"name": "KATIXX DESIGNS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704795095", "d": {"name": "BALLINA ISLAND MOTOR INN", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
@@ -81361,26 +81361,26 @@
 {"acn": "704795166", "d": {"name": "JANSZ CREATIVE ENTERPRISES INTERNATIONAL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704795175", "d": {"name": "JJ MANHATTAN CLEANING SERVICE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704795184", "d": {"name": "THE BUG PLUG", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704795193", "d": null}
+{"acn": "704795193", "d": null, "r": 1}
 {"acn": "704795200", "d": {"name": "CJ PROPERTY SOLUTIONS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "LARRAKEYAH 0820 NT", "suburb": "LARRAKEYAH", "postcode": "0820", "state": "NT"}, {"type": "Principal Place of business", "address": "LARRAKEYAH 0820 NT", "suburb": "LARRAKEYAH", "postcode": "0820", "state": "NT"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795219", "d": {"name": "WAYPOINT MENTOR", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704795228", "d": {"name": "INDIA WITH ME", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704795237", "d": {"name": "UNION PERFORMANCE MECHANICS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704795246", "d": null}
+{"acn": "704795246", "d": null, "r": 1}
 {"acn": "704795255", "d": {"name": "JOHNSTON MEMORIAL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704795264", "d": null}
+{"acn": "704795264", "d": null, "r": 1}
 {"acn": "704795273", "d": {"name": "DE GRAAF FAMILY SMSF PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Superannuation Trustee Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "CAULFIELD 3162 VIC", "suburb": "CAULFIELD", "postcode": "3162", "state": "VIC"}, {"type": "Principal Place of business", "address": "CAULFIELD 3162 VIC", "suburb": "CAULFIELD", "postcode": "3162", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795282", "d": {"name": "SMARTDUMBIOTHINGS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704795291", "d": {"name": "THE BUG PLUG", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704795308", "d": {"name": "ROX BROADBAND PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "BRISBANE CITY 4000 QLD", "suburb": "BRISBANE CITY", "postcode": "4000", "state": "QLD"}, {"type": "Principal Place of business", "address": "ASHGROVE 4060 QLD", "suburb": "ASHGROVE", "postcode": "4060", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795317", "d": {"name": "UNION PERFORMANCE MECHANICS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704795326", "d": null}
+{"acn": "704795326", "d": null, "r": 1}
 {"acn": "704795335", "d": {"name": "AUSTRALIAN CARE CONNECT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704795344", "d": {"name": "UNSTRATA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704795353", "d": {"name": "SUNSHINE COAST PROPERTY SERVICES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704795362", "d": {"name": "TATALA SUPER PTY. LTD.", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Superannuation Trustee Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "CRONULLA 2230 NSW", "suburb": "CRONULLA", "postcode": "2230", "state": "NSW"}, {"type": "Principal Place of business", "address": "CRONULLA 2230 NSW", "suburb": "CRONULLA", "postcode": "2230", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795371", "d": {"name": "I2O SYSTEM", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704795380", "d": null}
+{"acn": "704795380", "d": null, "r": 1}
 {"acn": "704795399", "d": {"name": "BIGGENDEN ROSE FESTIVAL INC", "type": "Associations", "class": "-", "subClass": "-", "status": "Pending", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704795406", "d": {"name": "SLEEK MARKETING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704795415", "d": {"name": "JALTECH CONSULTING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
@@ -81393,26 +81393,26 @@
 {"acn": "704795488", "d": {"name": "BOULEVARD HOLIDAY RENTALS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704795497", "d": {"name": "JBL INVESTMENTS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "RIVERWOOD 2210 NSW", "suburb": "RIVERWOOD", "postcode": "2210", "state": "NSW"}, {"type": "Principal Place of business", "address": "RIVERWOOD 2210 NSW", "suburb": "RIVERWOOD", "postcode": "2210", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795504", "d": {"name": "KESTREL BUILDING CERTIFIERS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "BIRTINYA 4575 QLD", "suburb": "BIRTINYA", "postcode": "4575", "state": "QLD"}, {"type": "Principal Place of business", "address": "ORMISTON 4160 QLD", "suburb": "ORMISTON", "postcode": "4160", "state": "QLD"}], "registrationDate": "2026-12-07"}}
-{"acn": "704795513", "d": null}
+{"acn": "704795513", "d": null, "r": 1}
 {"acn": "704795522", "d": {"name": "NORTHERN BEACHES KIDS HEALTH PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "SYDNEY 2000 NSW", "suburb": "SYDNEY", "postcode": "2000", "state": "NSW"}, {"type": "Principal Place of business", "address": "NARRAWEENA 2099 NSW", "suburb": "NARRAWEENA", "postcode": "2099", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795531", "d": {"name": "REPOINTING & CO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704795540", "d": null}
-{"acn": "704795559", "d": null}
+{"acn": "704795540", "d": null, "r": 1}
+{"acn": "704795559", "d": null, "r": 1}
 {"acn": "704795568", "d": {"name": "BB PLASTERING SERVICES PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "LEEMING 6149 WA", "suburb": "LEEMING", "postcode": "6149", "state": "WA"}, {"type": "Principal Place of business", "address": "LEEMING 6149 WA", "suburb": "LEEMING", "postcode": "6149", "state": "WA"}], "registrationDate": "2026-12-07"}}
-{"acn": "704795577", "d": null}
+{"acn": "704795577", "d": null, "r": 1}
 {"acn": "704795586", "d": {"name": "LUSH BLOOM EVENTS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704795595", "d": {"name": "AJL SECURITY PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "WAGGA WAGGA 2650 NSW", "suburb": "WAGGA WAGGA", "postcode": "2650", "state": "NSW"}, {"type": "Principal Place of business", "address": "WAGGA WAGGA 2650 NSW", "suburb": "WAGGA WAGGA", "postcode": "2650", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704795602", "d": null}
+{"acn": "704795602", "d": null, "r": 1}
 {"acn": "704795611", "d": {"name": "BRICKLAYING PRO AUS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "KALLANGUR 4503 QLD", "suburb": "KALLANGUR", "postcode": "4503", "state": "QLD"}, {"type": "Principal Place of business", "address": "KALLANGUR 4503 QLD", "suburb": "KALLANGUR", "postcode": "4503", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795620", "d": {"name": "MASTER BRICK", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704795639", "d": null}
+{"acn": "704795639", "d": null, "r": 1}
 {"acn": "704795648", "d": {"name": "MODLYNK", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704795657", "d": {"name": "THE FUNERAL SUPPLY CO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704795666", "d": {"name": "SIGNS OF THE TIME CO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704795675", "d": {"name": "COOMA GRAZING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704795684", "d": {"name": "GOLDEN HEARTS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "BELLA VISTA 2153 NSW", "suburb": "BELLA VISTA", "postcode": "2153", "state": "NSW"}, {"type": "Principal Place of business", "address": "BELLA VISTA 2153 NSW", "suburb": "BELLA VISTA", "postcode": "2153", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795693", "d": {"name": "CHOA CYBERSECURITY AND RISK ASSURANCE SERVICES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704795700", "d": null}
+{"acn": "704795700", "d": null, "r": 1}
 {"acn": "704795719", "d": {"name": "S & M GROUP BT PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "SHEPPARTON 3630 VIC", "suburb": "SHEPPARTON", "postcode": "3630", "state": "VIC"}, {"type": "Principal Place of business", "address": "SHEPPARTON 3630 VIC", "suburb": "SHEPPARTON", "postcode": "3630", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795728", "d": {"name": "LITTLE THINGS TECHNOLOGY PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "MANLY 4179 QLD", "suburb": "MANLY", "postcode": "4179", "state": "QLD"}, {"type": "Principal Place of business", "address": "MANLY 4179 QLD", "suburb": "MANLY", "postcode": "4179", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795737", "d": {"name": "DUNNY MATE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
@@ -81432,17 +81432,17 @@
 {"acn": "704795871", "d": {"name": "K9 SYNERGY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704795880", "d": {"name": "MILLER STREET INVESTMENTS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "PARRAMATTA 2150 NSW", "suburb": "PARRAMATTA", "postcode": "2150", "state": "NSW"}, {"type": "Principal Place of business", "address": "SOUTH GRANVILLE 2142 NSW", "suburb": "SOUTH GRANVILLE", "postcode": "2142", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795899", "d": {"name": "MCM PROPERTY ADVISORS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704795906", "d": null}
+{"acn": "704795906", "d": null, "r": 1}
 {"acn": "704795915", "d": {"name": "LITHGOW PROPERTY PROJECTS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "CLAYTON SOUTH 3169 VIC", "suburb": "CLAYTON SOUTH", "postcode": "3169", "state": "VIC"}, {"type": "Principal Place of business", "address": "CLAYTON SOUTH 3169 VIC", "suburb": "CLAYTON SOUTH", "postcode": "3169", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795924", "d": {"name": "COMPARE PRIVATE SCHOOLS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704795933", "d": null}
+{"acn": "704795933", "d": null, "r": 1}
 {"acn": "704795942", "d": {"name": "SEVEN PEBBLE PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "GROVEDALE 3216 VIC", "suburb": "GROVEDALE", "postcode": "3216", "state": "VIC"}, {"type": "Principal Place of business", "address": "GROVEDALE 3216 VIC", "suburb": "GROVEDALE", "postcode": "3216", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795951", "d": {"name": "SEVEN PEBBLE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704795960", "d": null}
-{"acn": "704795979", "d": null}
+{"acn": "704795960", "d": null, "r": 1}
+{"acn": "704795979", "d": null, "r": 1}
 {"acn": "704795988", "d": {"name": "HFX HOLDING PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "BRISBANE CITY 4000 QLD", "suburb": "BRISBANE CITY", "postcode": "4000", "state": "QLD"}, {"type": "Principal Place of business", "address": "BRISBANE CITY 4000 QLD", "suburb": "BRISBANE CITY", "postcode": "4000", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704795997", "d": {"name": "VINYL WRAP STUDIO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704796001", "d": null}
+{"acn": "704796001", "d": null, "r": 1}
 {"acn": "704796010", "d": {"name": "ELLIPS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704796029", "d": {"name": "DEFINE HAUS AESTHETICS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704796038", "d": {"name": "VSV PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "SOUTHERN RIVER 6110 WA", "suburb": "SOUTHERN RIVER", "postcode": "6110", "state": "WA"}, {"type": "Principal Place of business", "address": "SOUTHERN RIVER 6110 WA", "suburb": "SOUTHERN RIVER", "postcode": "6110", "state": "WA"}], "registrationDate": "2026-12-07"}}
@@ -81452,59 +81452,59 @@
 {"acn": "704796074", "d": {"name": "GRAFFEX", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704796083", "d": {"name": "NORDIC LAMMIN", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704796092", "d": {"name": "THE BRANCH PANTRY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704796109", "d": null}
+{"acn": "704796109", "d": null, "r": 1}
 {"acn": "704796118", "d": {"name": "DARK ORCHID", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704796127", "d": {"name": "MACCARI", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704796136", "d": null}
+{"acn": "704796136", "d": {"name": "PMWJRB HOLDINGS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "BRISBANE CITY 4000 QLD", "suburb": "BRISBANE CITY", "postcode": "4000", "state": "QLD"}, {"type": "Principal Place of business", "address": "RED HILL 4059 QLD", "suburb": "RED HILL", "postcode": "4059", "state": "QLD"}], "registrationDate": "2026-12-08"}, "r": 1}
 {"acn": "704796145", "d": {"name": "CUSTOM COASTAL CARPENTRY CO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704796154", "d": {"name": "FERAL ANIMAL & BIRD CONTROL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704796163", "d": {"name": "BELIEVE SPORTS ACADEMY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704796172", "d": {"name": "ALTRO AND MORE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704796181", "d": null}
+{"acn": "704796181", "d": null, "r": 1}
 {"acn": "704796190", "d": {"name": "CREMA CLOUD CO PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "SURRY HILLS 2010 NSW", "suburb": "SURRY HILLS", "postcode": "2010", "state": "NSW"}, {"type": "Principal Place of business", "address": "SURRY HILLS 2010 NSW", "suburb": "SURRY HILLS", "postcode": "2010", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796207", "d": {"name": "UNITY WORKFORCE & LOGISTICS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "GRIFFITH 2680 NSW", "suburb": "GRIFFITH", "postcode": "2680", "state": "NSW"}, {"type": "Principal Place of business", "address": "GRIFFITH 2680 NSW", "suburb": "GRIFFITH", "postcode": "2680", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704796216", "d": null}
+{"acn": "704796216", "d": null, "r": 1}
 {"acn": "704796225", "d": {"name": "L & K BOSWELL TRANSPORT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704796234", "d": null}
-{"acn": "704796243", "d": null}
+{"acn": "704796234", "d": null, "r": 1}
+{"acn": "704796243", "d": null, "r": 1}
 {"acn": "704796252", "d": {"name": "FRESH & FAMILIAR DELI PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "CAULFIELD SOUTH 3162 VIC", "suburb": "CAULFIELD SOUTH", "postcode": "3162", "state": "VIC"}, {"type": "Principal Place of business", "address": "CAULFIELD SOUTH 3162 VIC", "suburb": "CAULFIELD SOUTH", "postcode": "3162", "state": "VIC"}], "registrationDate": "2026-12-07"}}
-{"acn": "704796261", "d": null}
+{"acn": "704796261", "d": null, "r": 1}
 {"acn": "704796270", "d": {"name": "PRIME PUNJAB CONSTRUCTIONS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "KALKALLO 3064 VIC", "suburb": "KALKALLO", "postcode": "3064", "state": "VIC"}, {"type": "Principal Place of business", "address": "KALKALLO 3064 VIC", "suburb": "KALKALLO", "postcode": "3064", "state": "VIC"}], "registrationDate": "2026-12-07"}}
-{"acn": "704796289", "d": null}
+{"acn": "704796289", "d": null, "r": 1}
 {"acn": "704796298", "d": {"name": "SUPER DUMPLINGS STREET FOOD PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "KELLYVILLE 2155 NSW", "suburb": "KELLYVILLE", "postcode": "2155", "state": "NSW"}, {"type": "Principal Place of business", "address": "KELLYVILLE 2155 NSW", "suburb": "KELLYVILLE", "postcode": "2155", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704796305", "d": null}
-{"acn": "704796314", "d": null}
-{"acn": "704796323", "d": null}
+{"acn": "704796305", "d": null, "r": 1}
+{"acn": "704796314", "d": null, "r": 1}
+{"acn": "704796323", "d": null, "r": 1}
 {"acn": "704796332", "d": {"name": "WILTSHIRE ASSOCIATES PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "MONT ALBERT NORTH 3129 VIC", "suburb": "MONT ALBERT NORTH", "postcode": "3129", "state": "VIC"}, {"type": "Principal Place of business", "address": "MONT ALBERT NORTH 3129 VIC", "suburb": "MONT ALBERT NORTH", "postcode": "3129", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796341", "d": {"name": "SUPPORT CREST", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704796350", "d": null}
+{"acn": "704796350", "d": null, "r": 1}
 {"acn": "704796369", "d": {"name": "GLAMND HIRE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704796378", "d": {"name": "DANCE RADIO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704796387", "d": null}
-{"acn": "704796396", "d": null}
+{"acn": "704796387", "d": null, "r": 1}
+{"acn": "704796396", "d": {"name": "G3SD SERVICES PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "DEANSIDE 3336 VIC", "suburb": "DEANSIDE", "postcode": "3336", "state": "VIC"}, {"type": "Principal Place of business", "address": "DEANSIDE 3336 VIC", "suburb": "DEANSIDE", "postcode": "3336", "state": "VIC"}], "registrationDate": "2026-12-08"}, "r": 1}
 {"acn": "704796403", "d": {"name": "DENSIX INTEGRATED SERVICES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704796412", "d": null}
-{"acn": "704796421", "d": null}
+{"acn": "704796412", "d": null, "r": 1}
+{"acn": "704796421", "d": null, "r": 1}
 {"acn": "704796430", "d": {"name": "FIRE PROTECTION AUSTRALIA PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "NORWEST 2153 NSW", "suburb": "NORWEST", "postcode": "2153", "state": "NSW"}, {"type": "Principal Place of business", "address": "NORWEST 2153 NSW", "suburb": "NORWEST", "postcode": "2153", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796449", "d": {"name": "DIRECTORY AUSTRALIA NETWORK", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704796458", "d": null}
+{"acn": "704796458", "d": {"name": "DORICO TRADING PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "ZETLAND 2017 NSW", "suburb": "ZETLAND", "postcode": "2017", "state": "NSW"}, {"type": "Principal Place of business", "address": "ZETLAND 2017 NSW", "suburb": "ZETLAND", "postcode": "2017", "state": "NSW"}], "registrationDate": "2026-12-08"}, "r": 1}
 {"acn": "704796467", "d": {"name": "FLOSS DENTAL STAFFING PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "BRISBANE CITY 4000 QLD", "suburb": "BRISBANE CITY", "postcode": "4000", "state": "QLD"}, {"type": "Principal Place of business", "address": "COORPAROO 4151 QLD", "suburb": "COORPAROO", "postcode": "4151", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796476", "d": {"name": "FLOSS DENTAL OPERATIONS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "BRISBANE CITY 4000 QLD", "suburb": "BRISBANE CITY", "postcode": "4000", "state": "QLD"}, {"type": "Principal Place of business", "address": "COORPAROO 4151 QLD", "suburb": "COORPAROO", "postcode": "4151", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796485", "d": {"name": "MATADOR CLEANING SERVICES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704796494", "d": null}
-{"acn": "704796501", "d": null}
+{"acn": "704796494", "d": null, "r": 1}
+{"acn": "704796501", "d": null, "r": 1}
 {"acn": "704796510", "d": {"name": "HAIDRI PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "TAS", "addresses": [{"type": "Registered Office", "address": "WEST LAUNCESTON 7250 TAS", "suburb": "WEST LAUNCESTON", "postcode": "7250", "state": "TAS"}, {"type": "Principal Place of business", "address": "WEST LAUNCESTON 7250 TAS", "suburb": "WEST LAUNCESTON", "postcode": "7250", "state": "TAS"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796529", "d": {"name": "OCP FENCING PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "BELROSE 2085 NSW", "suburb": "BELROSE", "postcode": "2085", "state": "NSW"}, {"type": "Principal Place of business", "address": "BELROSE 2085 NSW", "suburb": "BELROSE", "postcode": "2085", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796538", "d": {"name": "CAZ INVESTMENTS LTD", "type": "Nonc", "class": "-", "subClass": "-", "status": "Not Registered-Organisations Of Type 'Nonc','Nret'", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704796547", "d": {"name": "CHEESMAN PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "BLACK HILL 3350 VIC", "suburb": "BLACK HILL", "postcode": "3350", "state": "VIC"}, {"type": "Principal Place of business", "address": "BLACK HILL 3350 VIC", "suburb": "BLACK HILL", "postcode": "3350", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796556", "d": {"name": "BUZZACOT INVESTMENTS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "MOUNT LAWLEY 6050 WA", "suburb": "MOUNT LAWLEY", "postcode": "6050", "state": "WA"}, {"type": "Principal Place of business", "address": "MOUNT PLEASANT 6153 WA", "suburb": "MOUNT PLEASANT", "postcode": "6153", "state": "WA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796565", "d": {"name": "TOMA LABS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704796574", "d": null}
+{"acn": "704796574", "d": null, "r": 1}
 {"acn": "704796583", "d": {"name": "SOLHAVEN RESIDENCES PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "BURNLEY 3121 VIC", "suburb": "BURNLEY", "postcode": "3121", "state": "VIC"}, {"type": "Principal Place of business", "address": "WOLLERT 3750 VIC", "suburb": "WOLLERT", "postcode": "3750", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796592", "d": {"name": "CHARLES EDWARD STUART LEGAL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704796609", "d": null}
+{"acn": "704796609", "d": null, "r": 1}
 {"acn": "704796618", "d": {"name": "TICKALARA GRAZING COMPANY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704796627", "d": null}
+{"acn": "704796627", "d": null, "r": 1}
 {"acn": "704796636", "d": {"name": "CLIMATE PRO AIR SOLUTIONS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "WOLLERT 3750 VIC", "suburb": "WOLLERT", "postcode": "3750", "state": "VIC"}, {"type": "Principal Place of business", "address": "WOLLERT 3750 VIC", "suburb": "WOLLERT", "postcode": "3750", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796645", "d": {"name": "A AND J JACOB SUPER PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Superannuation Trustee Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "FREMANTLE 6160 WA", "suburb": "FREMANTLE", "postcode": "6160", "state": "WA"}, {"type": "Principal Place of business", "address": "ROCKINGHAM 6168 WA", "suburb": "ROCKINGHAM", "postcode": "6168", "state": "WA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796654", "d": {"name": "PALM HEALTHCARE NO 7 PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "ACT", "addresses": [{"type": "Registered Office", "address": "DENMAN PROSPECT 2611 ACT", "suburb": "DENMAN PROSPECT", "postcode": "2611", "state": "ACT"}, {"type": "Principal Place of business", "address": "DENMAN PROSPECT 2611 ACT", "suburb": "DENMAN PROSPECT", "postcode": "2611", "state": "ACT"}], "registrationDate": "2026-12-07"}}
@@ -81517,12 +81517,12 @@
 {"acn": "704796725", "d": {"name": "ADJUSTED EDUCATION", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704796734", "d": {"name": "THK TRADING PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "DHARRUK 2770 NSW", "suburb": "DHARRUK", "postcode": "2770", "state": "NSW"}, {"type": "Principal Place of business", "address": "DHARRUK 2770 NSW", "suburb": "DHARRUK", "postcode": "2770", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796743", "d": {"name": "KILLI PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "ELIZABETH HILLS 2171 NSW", "suburb": "ELIZABETH HILLS", "postcode": "2171", "state": "NSW"}, {"type": "Principal Place of business", "address": "ELIZABETH HILLS 2171 NSW", "suburb": "ELIZABETH HILLS", "postcode": "2171", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704796752", "d": null}
-{"acn": "704796761", "d": null}
-{"acn": "704796770", "d": null}
-{"acn": "704796789", "d": null}
-{"acn": "704796798", "d": null}
-{"acn": "704796805", "d": null}
+{"acn": "704796752", "d": null, "r": 1}
+{"acn": "704796761", "d": null, "r": 1}
+{"acn": "704796770", "d": {"name": "SUBTECH XYZ PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "RYDE 2112 NSW", "suburb": "RYDE", "postcode": "2112", "state": "NSW"}, {"type": "Principal Place of business", "address": "RYDE 2112 NSW", "suburb": "RYDE", "postcode": "2112", "state": "NSW"}], "registrationDate": "2026-12-08"}, "r": 1}
+{"acn": "704796789", "d": null, "r": 1}
+{"acn": "704796798", "d": null, "r": 1}
+{"acn": "704796805", "d": null, "r": 1}
 {"acn": "704796814", "d": {"name": "SEPARATION PERSONAL ASSISTANT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704796823", "d": {"name": "SAMAANA LAWYERS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "DANDENONG 3175 VIC", "suburb": "DANDENONG", "postcode": "3175", "state": "VIC"}, {"type": "Principal Place of business", "address": "DANDENONG 3175 VIC", "suburb": "DANDENONG", "postcode": "3175", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796832", "d": {"name": "DDLD CAPITAL PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "MOUNT LAWLEY 6050 WA", "suburb": "MOUNT LAWLEY", "postcode": "6050", "state": "WA"}, {"type": "Principal Place of business", "address": "BUSHMEAD 6055 WA", "suburb": "BUSHMEAD", "postcode": "6055", "state": "WA"}], "registrationDate": "2026-12-07"}}
@@ -81534,32 +81534,32 @@
 {"acn": "704796896", "d": {"name": "SMOKE & SOLITUDE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704796903", "d": {"name": "FULL CLASS PARTNERS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704796912", "d": {"name": "WATERTANKS.COM.AU", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704796921", "d": null}
+{"acn": "704796921", "d": {"name": "ZEUUS INVESTMENTS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "GRIFFITH 2680 NSW", "suburb": "GRIFFITH", "postcode": "2680", "state": "NSW"}, {"type": "Principal Place of business", "address": "GRIFFITH 2680 NSW", "suburb": "GRIFFITH", "postcode": "2680", "state": "NSW"}], "registrationDate": "2026-12-08"}, "r": 1}
 {"acn": "704796930", "d": {"name": "ELECTABUZZ ENERGY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704796949", "d": {"name": "ST. FLORA CREATIVE STUDIO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704796958", "d": {"name": "VAULT AND VOICE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704796967", "d": {"name": "MOUNT HUTTON PROPERTY HOLDINGS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "PARRAMATTA 2150 NSW", "suburb": "PARRAMATTA", "postcode": "2150", "state": "NSW"}, {"type": "Principal Place of business", "address": "PARRAMATTA 2150 NSW", "suburb": "PARRAMATTA", "postcode": "2150", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704796976", "d": {"name": "MOMENTS & CO PHOTOGRAPHY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704796985", "d": {"name": "OLIVES&SPICE FUSION", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704796994", "d": null}
+{"acn": "704796994", "d": null, "r": 1}
 {"acn": "704797008", "d": {"name": "BURRUM DIESEL SERVICES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704797017", "d": null}
+{"acn": "704797017", "d": null, "r": 1}
 {"acn": "704797026", "d": {"name": "GUIDEME REHABILITATION PTY. LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "MELBOURNE 3004 VIC", "suburb": "MELBOURNE", "postcode": "3004", "state": "VIC"}, {"type": "Principal Place of business", "address": "MELBOURNE 3004 VIC", "suburb": "MELBOURNE", "postcode": "3004", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704797035", "d": {"name": "THE GHAN MULTICULTURAL COMMUNITY INCORPORATED", "type": "Associations", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797044", "d": {"name": "DEOL & JAGRAJ TRANSPORT PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "GABLES 2765 NSW", "suburb": "GABLES", "postcode": "2765", "state": "NSW"}, {"type": "Principal Place of business", "address": "GABLES 2765 NSW", "suburb": "GABLES", "postcode": "2765", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704797053", "d": {"name": "THORP ARCH RECRUITMENT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704797062", "d": null}
+{"acn": "704797062", "d": null, "r": 1}
 {"acn": "704797071", "d": {"name": "BE CREATIVE TALENT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797080", "d": {"name": "STAY CURIOUS PSYCHOLOGY & CONSULTING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797099", "d": {"name": "MOSTYN HIGHLAND FOLD", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704797106", "d": null}
+{"acn": "704797106", "d": null, "r": 1}
 {"acn": "704797115", "d": {"name": "NEED4SPEED", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797124", "d": {"name": "TRADIEWING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797133", "d": {"name": "TAM EOIN MECHANICAL PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "SOUTH PERTH 6151 WA", "suburb": "SOUTH PERTH", "postcode": "6151", "state": "WA"}, {"type": "Principal Place of business", "address": "BANKSIA GROVE 6031 WA", "suburb": "BANKSIA GROVE", "postcode": "6031", "state": "WA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704797142", "d": {"name": "BYFORD FREE FOOD MARKET INCORPORATED", "type": "Associations", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-03"}}
 {"acn": "704797151", "d": {"name": "RANKBEE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797160", "d": {"name": "SEPARATION PERSONAL ASSISTANCE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704797179", "d": null}
+{"acn": "704797179", "d": null, "r": 1}
 {"acn": "704797188", "d": {"name": "NEED4SPEED", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797197", "d": {"name": "CO THU QUAN ST ALBANS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797204", "d": {"name": "HOME RUN APPS PTY LTD", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
@@ -81569,40 +81569,40 @@
 {"acn": "704797240", "d": {"name": "NEED4SPEED", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797259", "d": {"name": "VIRTUHQ", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797268", "d": {"name": "SHOW BB HOLDINGS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "DUNCRAIG 6023 WA", "suburb": "DUNCRAIG", "postcode": "6023", "state": "WA"}, {"type": "Principal Place of business", "address": "YANGEBUP 6164 WA", "suburb": "YANGEBUP", "postcode": "6164", "state": "WA"}], "registrationDate": "2026-12-07"}}
-{"acn": "704797277", "d": null}
-{"acn": "704797286", "d": null}
+{"acn": "704797277", "d": null, "r": 1}
+{"acn": "704797286", "d": null, "r": 1}
 {"acn": "704797295", "d": {"name": "CONGOLESE PASTORS ASSOCIATION OF WESTERN AUSTRALIA INC.", "type": "Associations", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-04"}}
-{"acn": "704797302", "d": null}
+{"acn": "704797302", "d": null, "r": 1}
 {"acn": "704797311", "d": {"name": "KIYOXD", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797320", "d": {"name": "FERDINANDS LEGAL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704797339", "d": null}
+{"acn": "704797339", "d": null, "r": 1}
 {"acn": "704797348", "d": {"name": "H&F VENTURES PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "ARMSTRONG CREEK 3217 VIC", "suburb": "ARMSTRONG CREEK", "postcode": "3217", "state": "VIC"}, {"type": "Principal Place of business", "address": "ARMSTRONG CREEK 3217 VIC", "suburb": "ARMSTRONG CREEK", "postcode": "3217", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704797357", "d": {"name": "NATUZZI ITALIA VIC", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797366", "d": {"name": "FAIRBURN FAMILY SUPERFUND PTY. LTD.", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Superannuation Trustee Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "TERRIGAL 2260 NSW", "suburb": "TERRIGAL", "postcode": "2260", "state": "NSW"}, {"type": "Principal Place of business", "address": "TERRIGAL 2260 NSW", "suburb": "TERRIGAL", "postcode": "2260", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704797375", "d": null}
+{"acn": "704797375", "d": null, "r": 1}
 {"acn": "704797384", "d": {"name": "MATES RATES PROJECTS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797393", "d": {"name": "MK & CO CONSTRUCTIONS.", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797400", "d": {"name": "RC HOLDCO WA PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "HENDERSON 6166 WA", "suburb": "HENDERSON", "postcode": "6166", "state": "WA"}, {"type": "Principal Place of business", "address": "HENDERSON 6166 WA", "suburb": "HENDERSON", "postcode": "6166", "state": "WA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704797419", "d": {"name": "ACT ELITE LANDSCAPING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704797428", "d": null}
-{"acn": "704797437", "d": null}
+{"acn": "704797428", "d": null, "r": 1}
+{"acn": "704797437", "d": null, "r": 1}
 {"acn": "704797446", "d": {"name": "JIM'S MOWING (MOUNT STUART)", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704797455", "d": null}
+{"acn": "704797455", "d": null, "r": 1}
 {"acn": "704797464", "d": {"name": "MADER Z'S KITCHEN", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704797473", "d": null}
+{"acn": "704797473", "d": null, "r": 1}
 {"acn": "704797482", "d": {"name": "MATORI TOOLS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "LANDSDALE 6065 WA", "suburb": "LANDSDALE", "postcode": "6065", "state": "WA"}, {"type": "Principal Place of business", "address": "LANDSDALE 6065 WA", "suburb": "LANDSDALE", "postcode": "6065", "state": "WA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704797491", "d": {"name": "TOMA LABS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797508", "d": {"name": "AAE GROUP HOLDINGS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "MELBOURNE 3000 VIC", "suburb": "MELBOURNE", "postcode": "3000", "state": "VIC"}, {"type": "Principal Place of business", "address": "MELBOURNE 3000 VIC", "suburb": "MELBOURNE", "postcode": "3000", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704797517", "d": {"name": "AVENTURA DOG CO.", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797526", "d": {"name": "ALTUM MINISTRIES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704797535", "d": null}
+{"acn": "704797535", "d": {"name": "GOLDIE HOMES PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "BUNDALL 4217 QLD", "suburb": "BUNDALL", "postcode": "4217", "state": "QLD"}, {"type": "Principal Place of business", "address": "MAIN BEACH 4217 QLD", "suburb": "MAIN BEACH", "postcode": "4217", "state": "QLD"}], "registrationDate": "2026-12-09"}, "r": 1}
 {"acn": "704797544", "d": {"name": "READY ELECTRICAL, AIR CONDITIONING & PLUMBING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704797553", "d": null}
+{"acn": "704797553", "d": null, "r": 1}
 {"acn": "704797562", "d": {"name": "MD TECHNOLOGY PARTNERS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "BEXLEY 2207 NSW", "suburb": "BEXLEY", "postcode": "2207", "state": "NSW"}, {"type": "Principal Place of business", "address": "BEXLEY 2207 NSW", "suburb": "BEXLEY", "postcode": "2207", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704797571", "d": {"name": "LOVE LOZZY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704797580", "d": null}
+{"acn": "704797580", "d": null, "r": 1}
 {"acn": "704797599", "d": {"name": "JETTSON HOLDINGS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NT", "addresses": [{"type": "Registered Office", "address": "DARWIN CITY 0800 NT", "suburb": "DARWIN CITY", "postcode": "0800", "state": "NT"}, {"type": "Principal Place of business", "address": "PARAP 0820 NT", "suburb": "PARAP", "postcode": "0820", "state": "NT"}], "registrationDate": "2026-12-07"}}
-{"acn": "704797606", "d": null}
+{"acn": "704797606", "d": null, "r": 1}
 {"acn": "704797615", "d": {"name": "HBA ROOFING GROUP", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797624", "d": {"name": "DIVINE_HLUB", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797633", "d": {"name": "WA CLAIMS ADVANTAGE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
@@ -81618,30 +81618,30 @@
 {"acn": "704797731", "d": {"name": "SMOO STUDIO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797740", "d": {"name": "RMC FIELD SERVICE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797759", "d": {"name": "SUPA GLEAM", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704797768", "d": null}
+{"acn": "704797768", "d": {"name": "KAL8MI PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "JOONDALUP 6027 WA", "suburb": "JOONDALUP", "postcode": "6027", "state": "WA"}, {"type": "Principal Place of business", "address": "SOUTH KALGOORLIE 6430 WA", "suburb": "SOUTH KALGOORLIE", "postcode": "6430", "state": "WA"}], "registrationDate": "2026-12-08"}, "r": 1}
 {"acn": "704797777", "d": {"name": "FOLKSHIRE BOOKS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797786", "d": {"name": "LIME LOGISTICS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "BEXLEY 2207 NSW", "suburb": "BEXLEY", "postcode": "2207", "state": "NSW"}, {"type": "Principal Place of business", "address": "BEXLEY 2207 NSW", "suburb": "BEXLEY", "postcode": "2207", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704797795", "d": null}
-{"acn": "704797802", "d": null}
+{"acn": "704797795", "d": null, "r": 1}
+{"acn": "704797802", "d": null, "r": 1}
 {"acn": "704797811", "d": {"name": "DHALIWAL FREIGHT SOLUTIONS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "TARNEIT 3029 VIC", "suburb": "TARNEIT", "postcode": "3029", "state": "VIC"}, {"type": "Principal Place of business", "address": "TARNEIT 3029 VIC", "suburb": "TARNEIT", "postcode": "3029", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704797820", "d": {"name": "AZTEC BUILT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797839", "d": {"name": "LIN & SHAN HEALTH PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "WILLOUGHBY EAST 2068 NSW", "suburb": "WILLOUGHBY EAST", "postcode": "2068", "state": "NSW"}, {"type": "Principal Place of business", "address": "WILLOUGHBY EAST 2068 NSW", "suburb": "WILLOUGHBY EAST", "postcode": "2068", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704797848", "d": {"name": "ON POINT CLADDING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797857", "d": {"name": "AUSTRALIAN UNDERGROUND GROUP PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "PIARA WATERS 6112 WA", "suburb": "PIARA WATERS", "postcode": "6112", "state": "WA"}, {"type": "Principal Place of business", "address": "PIARA WATERS 6112 WA", "suburb": "PIARA WATERS", "postcode": "6112", "state": "WA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704797866", "d": {"name": "COAST PRACTICE PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "ERINA 2250 NSW", "suburb": "ERINA", "postcode": "2250", "state": "NSW"}, {"type": "Principal Place of business", "address": "WAMBERAL 2260 NSW", "suburb": "WAMBERAL", "postcode": "2260", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704797875", "d": null}
+{"acn": "704797875", "d": null, "r": 1}
 {"acn": "704797884", "d": {"name": "EM EARTHMOVING GROUP", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797893", "d": {"name": "RED TAIL RESOURCES PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NT", "addresses": [{"type": "Registered Office", "address": "DARWIN CITY 0800 NT", "suburb": "DARWIN CITY", "postcode": "0800", "state": "NT"}, {"type": "Principal Place of business", "address": "PARAP 0820 NT", "suburb": "PARAP", "postcode": "0820", "state": "NT"}], "registrationDate": "2026-12-07"}}
-{"acn": "704797900", "d": null}
+{"acn": "704797900", "d": null, "r": 1}
 {"acn": "704797919", "d": {"name": "SUNCON EVENTS PTY. LTD.", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "BANYA 4551 QLD", "suburb": "BANYA", "postcode": "4551", "state": "QLD"}, {"type": "Principal Place of business", "address": "BANYA 4551 QLD", "suburb": "BANYA", "postcode": "4551", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704797928", "d": {"name": "NORTH SOUTH TUITION", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797937", "d": {"name": "WHTABTPLUTO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704797946", "d": {"name": "AUSINDO CARE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797955", "d": {"name": "ROUND THE CORNER PIZZERIA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704797964", "d": {"name": "LAST CALL DRESS HIRE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704797973", "d": null}
-{"acn": "704797982", "d": null}
-{"acn": "704797991", "d": null}
+{"acn": "704797973", "d": null, "r": 1}
+{"acn": "704797982", "d": null, "r": 1}
+{"acn": "704797991", "d": null, "r": 1}
 {"acn": "704798005", "d": {"name": "ONEHEART RESONANT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704798014", "d": {"name": "COZY PET J&S PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "MANLY VALE 2093 NSW", "suburb": "MANLY VALE", "postcode": "2093", "state": "NSW"}, {"type": "Principal Place of business", "address": "MANLY VALE 2093 NSW", "suburb": "MANLY VALE", "postcode": "2093", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704798023", "d": {"name": "B-LEAF LANDSCAPE & GARDENING SERVICES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
@@ -81653,54 +81653,54 @@
 {"acn": "704798087", "d": {"name": "RENO TRACK", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704798096", "d": {"name": "CFL VENDING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704798103", "d": {"name": "GOOD DAY PROJECTS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798112", "d": null}
-{"acn": "704798121", "d": null}
+{"acn": "704798112", "d": null, "r": 1}
+{"acn": "704798121", "d": null, "r": 1}
 {"acn": "704798130", "d": {"name": "LNM HOLDINGS PTY LTD.", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "ACT", "addresses": [{"type": "Registered Office", "address": "JERRABOMBERRA 2619 NSW", "suburb": "JERRABOMBERRA", "postcode": "2619", "state": "NSW"}, {"type": "Principal Place of business", "address": "FYSHWICK 2609 ACT", "suburb": "FYSHWICK", "postcode": "2609", "state": "ACT"}], "registrationDate": "2026-12-07"}}
 {"acn": "704798149", "d": {"name": "CARGORA OFFICIAL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704798158", "d": {"name": "A M ENGINEERING & HOME SOLUTIONS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798167", "d": null}
-{"acn": "704798176", "d": null}
-{"acn": "704798185", "d": null}
+{"acn": "704798167", "d": null, "r": 1}
+{"acn": "704798176", "d": {"name": "FLORENCE ROYALTIES AUSTRALIA PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "BONDI 2026 NSW", "suburb": "BONDI", "postcode": "2026", "state": "NSW"}, {"type": "Principal Place of business", "address": "BONDI 2026 NSW", "suburb": "BONDI", "postcode": "2026", "state": "NSW"}], "registrationDate": "2026-12-08"}, "r": 1}
+{"acn": "704798185", "d": null, "r": 1}
 {"acn": "704798194", "d": {"name": "YARRA BUILDERS INVESTMENTS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "DONNYBROOK 3064 VIC", "suburb": "DONNYBROOK", "postcode": "3064", "state": "VIC"}, {"type": "Principal Place of business", "address": "DONNYBROOK 3064 VIC", "suburb": "DONNYBROOK", "postcode": "3064", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704798201", "d": {"name": "DIRTY LEADS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704798210", "d": {"name": "HAUS 9 PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "GEEBUNG 4034 QLD", "suburb": "GEEBUNG", "postcode": "4034", "state": "QLD"}, {"type": "Principal Place of business", "address": "GEEBUNG 4034 QLD", "suburb": "GEEBUNG", "postcode": "4034", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704798229", "d": {"name": "THREE FEATHERS COLLECTION", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798238", "d": null}
-{"acn": "704798247", "d": null}
+{"acn": "704798238", "d": null, "r": 1}
+{"acn": "704798247", "d": null, "r": 1}
 {"acn": "704798256", "d": {"name": "CLW CLEANING CO.", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704798265", "d": {"name": "PERISSO APP", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798274", "d": null}
+{"acn": "704798274", "d": null, "r": 1}
 {"acn": "704798283", "d": {"name": "DORA FAMILY DAYCARE PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "TARNEIT 3029 VIC", "suburb": "TARNEIT", "postcode": "3029", "state": "VIC"}, {"type": "Principal Place of business", "address": "TARNEIT 3029 VIC", "suburb": "TARNEIT", "postcode": "3029", "state": "VIC"}], "registrationDate": "2026-12-07"}}
-{"acn": "704798292", "d": null}
+{"acn": "704798292", "d": null, "r": 1}
 {"acn": "704798309", "d": {"name": "DIEGO & CO SURRY HILLS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "BELLEVUE HILL 2023 NSW", "suburb": "BELLEVUE HILL", "postcode": "2023", "state": "NSW"}, {"type": "Principal Place of business", "address": "SURRY HILLS 2010 NSW", "suburb": "SURRY HILLS", "postcode": "2010", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704798318", "d": null}
-{"acn": "704798327", "d": null}
+{"acn": "704798318", "d": null, "r": 1}
+{"acn": "704798327", "d": null, "r": 1}
 {"acn": "704798336", "d": {"name": "NOSTIMO & CO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704798345", "d": {"name": "BURNT CREEK PLATTERS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704798354", "d": {"name": "SANDHU ESTATE AGENTS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798363", "d": null}
-{"acn": "704798372", "d": null}
+{"acn": "704798363", "d": null, "r": 1}
+{"acn": "704798372", "d": null, "r": 1}
 {"acn": "704798381", "d": {"name": "SCRIPTED PLAY PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "ZETLAND 2017 NSW", "suburb": "ZETLAND", "postcode": "2017", "state": "NSW"}, {"type": "Principal Place of business", "address": "ZETLAND 2017 NSW", "suburb": "ZETLAND", "postcode": "2017", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704798390", "d": null}
+{"acn": "704798390", "d": null, "r": 1}
 {"acn": "704798407", "d": {"name": "LOCAL2YOU", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798416", "d": null}
+{"acn": "704798416", "d": null, "r": 1}
 {"acn": "704798425", "d": {"name": "HUMPHREY CIVIL GROUP PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "JENSEN 4818 QLD", "suburb": "JENSEN", "postcode": "4818", "state": "QLD"}, {"type": "Principal Place of business", "address": "JENSEN 4818 QLD", "suburb": "JENSEN", "postcode": "4818", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704798434", "d": {"name": "DANIYAH DIGITAL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798443", "d": null}
-{"acn": "704798452", "d": null}
+{"acn": "704798443", "d": null, "r": 1}
+{"acn": "704798452", "d": {"name": "ACTAR PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "ULTIMO 2007 NSW", "suburb": "ULTIMO", "postcode": "2007", "state": "NSW"}, {"type": "Principal Place of business", "address": "ULTIMO 2007 NSW", "suburb": "ULTIMO", "postcode": "2007", "state": "NSW"}], "registrationDate": "2026-12-08"}, "r": 1}
 {"acn": "704798461", "d": {"name": "ACTAR", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704798470", "d": {"name": "GREY GOLD CONCRETE & EXACAVATIONS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798489", "d": null}
-{"acn": "704798498", "d": null}
+{"acn": "704798489", "d": null, "r": 1}
+{"acn": "704798498", "d": null, "r": 1}
 {"acn": "704798505", "d": {"name": "FLORIST GARDENS MOUNT SHERIDAN", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704798514", "d": {"name": "LED SCREEN DISPLAYS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704798523", "d": {"name": "LIFT TO BELIEVE COACHING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704798532", "d": {"name": "JIM'S CARPET CLEANING (SUNBURY)", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798541", "d": null}
+{"acn": "704798541", "d": null, "r": 1}
 {"acn": "704798550", "d": {"name": "CONVICT BULLIES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704798569", "d": null}
+{"acn": "704798569", "d": null, "r": 1}
 {"acn": "704798578", "d": {"name": "THE REFINANCE HUB", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798587", "d": null}
+{"acn": "704798587", "d": null, "r": 1}
 {"acn": "704798596", "d": {"name": "SMASH & SKEWERS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704798603", "d": {"name": "RAIINE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704798612", "d": {"name": "SAJ BBQ AND FOOD SERVICES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
@@ -81708,113 +81708,113 @@
 {"acn": "704798630", "d": {"name": "CHASING THE VISION", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704798649", "d": {"name": "HAPPYBRIKS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704798658", "d": {"name": "HUMPHREY LANDSCAPES AND EARTHWORKS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798667", "d": null}
-{"acn": "704798676", "d": null}
-{"acn": "704798685", "d": null}
-{"acn": "704798694", "d": null}
+{"acn": "704798667", "d": null, "r": 1}
+{"acn": "704798676", "d": null, "r": 1}
+{"acn": "704798685", "d": null, "r": 1}
+{"acn": "704798694", "d": {"name": "PROLUXE PAINTING SERVICES PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "CRANBOURNE EAST 3977 VIC", "suburb": "CRANBOURNE EAST", "postcode": "3977", "state": "VIC"}, {"type": "Principal Place of business", "address": "CRANBOURNE EAST 3977 VIC", "suburb": "CRANBOURNE EAST", "postcode": "3977", "state": "VIC"}], "registrationDate": "2026-12-08"}, "r": 1}
 {"acn": "704798701", "d": {"name": "KABUL & CO PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "HALLAM 3803 VIC", "suburb": "HALLAM", "postcode": "3803", "state": "VIC"}, {"type": "Principal Place of business", "address": "HALLAM 3803 VIC", "suburb": "HALLAM", "postcode": "3803", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704798710", "d": {"name": "SMASH & SKEWERS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704798729", "d": null}
-{"acn": "704798738", "d": null}
+{"acn": "704798729", "d": null, "r": 1}
+{"acn": "704798738", "d": null, "r": 1}
 {"acn": "704798747", "d": {"name": "AMU CONSULTING PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "MELBOURNE 3000 VIC", "suburb": "MELBOURNE", "postcode": "3000", "state": "VIC"}, {"type": "Principal Place of business", "address": "MELBOURNE 3000 VIC", "suburb": "MELBOURNE", "postcode": "3000", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704798756", "d": {"name": "DAILY KEBABS & DOUGH", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704798765", "d": {"name": "HIMALAYA & OLIVA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704798774", "d": {"name": "ARKAY IMMIGRATION PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "SA", "addresses": [{"type": "Registered Office", "address": "MOUNT BARKER 5251 SA", "suburb": "MOUNT BARKER", "postcode": "5251", "state": "SA"}, {"type": "Principal Place of business", "address": "HILTON 5033 SA", "suburb": "HILTON", "postcode": "5033", "state": "SA"}], "registrationDate": "2026-12-07"}}
-{"acn": "704798783", "d": null}
-{"acn": "704798792", "d": null}
-{"acn": "704798809", "d": null}
+{"acn": "704798783", "d": null, "r": 1}
+{"acn": "704798792", "d": null, "r": 1}
+{"acn": "704798809", "d": null, "r": 1}
 {"acn": "704798818", "d": {"name": "COOK ELECTRICAL & DATA PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "WANNEROO 6065 WA", "suburb": "WANNEROO", "postcode": "6065", "state": "WA"}, {"type": "Principal Place of business", "address": "WANNEROO 6065 WA", "suburb": "WANNEROO", "postcode": "6065", "state": "WA"}], "registrationDate": "2026-12-07"}}
-{"acn": "704798827", "d": null}
-{"acn": "704798836", "d": null}
+{"acn": "704798827", "d": null, "r": 1}
+{"acn": "704798836", "d": null, "r": 1}
 {"acn": "704798845", "d": {"name": "GOLDEN AGE GAMING PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "EAST PERTH 6004 WA", "suburb": "EAST PERTH", "postcode": "6004", "state": "WA"}, {"type": "Principal Place of business", "address": "EAST PERTH 6004 WA", "suburb": "EAST PERTH", "postcode": "6004", "state": "WA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704798854", "d": {"name": "DEB NEILSON CELEBRANT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798863", "d": null}
+{"acn": "704798863", "d": null, "r": 1}
 {"acn": "704798872", "d": {"name": "REAY INDUSTRIAL SYSTEMS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798881", "d": null}
+{"acn": "704798881", "d": null, "r": 1}
 {"acn": "704798890", "d": {"name": "JSR LOGISTICS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "CHAMBERS FLAT 4133 QLD", "suburb": "CHAMBERS FLAT", "postcode": "4133", "state": "QLD"}, {"type": "Principal Place of business", "address": "CHAMBERS FLAT 4133 QLD", "suburb": "CHAMBERS FLAT", "postcode": "4133", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704798907", "d": {"name": "KILLER BEADS FABRICATION & WELDING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704798916", "d": {"name": "PRE ENTERTAINMENT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798925", "d": null}
-{"acn": "704798934", "d": null}
-{"acn": "704798943", "d": null}
+{"acn": "704798925", "d": null, "r": 1}
+{"acn": "704798934", "d": null, "r": 1}
+{"acn": "704798943", "d": null, "r": 1}
 {"acn": "704798952", "d": {"name": "DONNELL CONSTRUCTION", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704798961", "d": null}
-{"acn": "704798970", "d": null}
+{"acn": "704798961", "d": null, "r": 1}
+{"acn": "704798970", "d": null, "r": 1}
 {"acn": "704798989", "d": {"name": "INOVEX GROUP PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "WILLIAMS LANDING 3027 VIC", "suburb": "WILLIAMS LANDING", "postcode": "3027", "state": "VIC"}, {"type": "Principal Place of business", "address": "WILLIAMS LANDING 3027 VIC", "suburb": "WILLIAMS LANDING", "postcode": "3027", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704798998", "d": {"name": "123SITES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704799002", "d": {"name": "PANDA FAMILY STUDIO PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "CORINDA 4075 QLD", "suburb": "CORINDA", "postcode": "4075", "state": "QLD"}, {"type": "Principal Place of business", "address": "CORINDA 4075 QLD", "suburb": "CORINDA", "postcode": "4075", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704799011", "d": {"name": "HARDCORE REVIVAL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799020", "d": {"name": "HAUS 9", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704799039", "d": {"name": "TE KAHU", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704799048", "d": null}
+{"acn": "704799048", "d": null, "r": 1}
 {"acn": "704799057", "d": {"name": "ESCAPE95", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704799066", "d": {"name": "LEVANT & CO PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "GREYSTANES 2145 NSW", "suburb": "GREYSTANES", "postcode": "2145", "state": "NSW"}, {"type": "Principal Place of business", "address": "GREYSTANES 2145 NSW", "suburb": "GREYSTANES", "postcode": "2145", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704799075", "d": null}
+{"acn": "704799075", "d": null, "r": 1}
 {"acn": "704799084", "d": {"name": "SPECTRA TEES ADELAIDE PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "SA", "addresses": [{"type": "Registered Office", "address": "MELROSE PARK 5039 SA", "suburb": "MELROSE PARK", "postcode": "5039", "state": "SA"}, {"type": "Principal Place of business", "address": "MELROSE PARK 5039 SA", "suburb": "MELROSE PARK", "postcode": "5039", "state": "SA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704799093", "d": {"name": "OPALS ALIVE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704799100", "d": null}
+{"acn": "704799100", "d": null, "r": 1}
 {"acn": "704799119", "d": {"name": "THE SAUNA MUSE PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "NEWPORT 4020 QLD", "suburb": "NEWPORT", "postcode": "4020", "state": "QLD"}, {"type": "Principal Place of business", "address": "NEWPORT 4020 QLD", "suburb": "NEWPORT", "postcode": "4020", "state": "QLD"}], "registrationDate": "2026-12-07"}}
 {"acn": "704799128", "d": {"name": "THE SAUNA MUSE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704799137", "d": null}
-{"acn": "704799146", "d": null}
+{"acn": "704799137", "d": null, "r": 1}
+{"acn": "704799146", "d": null, "r": 1}
 {"acn": "704799155", "d": {"name": "OH HEY VENDING CO PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "NORAVILLE 2263 NSW", "suburb": "NORAVILLE", "postcode": "2263", "state": "NSW"}, {"type": "Principal Place of business", "address": "NORAVILLE 2263 NSW", "suburb": "NORAVILLE", "postcode": "2263", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704799164", "d": {"name": "TRAK SNAK", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704799173", "d": {"name": "HAZCORP HAZMAT SOLUTIONS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704799182", "d": {"name": "A PHILIA CIRCLE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704799191", "d": {"name": "TOKO 2U", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704799208", "d": null}
-{"acn": "704799217", "d": null}
-{"acn": "704799226", "d": null}
+{"acn": "704799208", "d": null, "r": 1}
+{"acn": "704799217", "d": null, "r": 1}
+{"acn": "704799226", "d": null, "r": 1}
 {"acn": "704799235", "d": {"name": "V FIGOTA ULU SUPER FUND PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Superannuation Trustee Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "BLACKETT 2770 NSW", "suburb": "BLACKETT", "postcode": "2770", "state": "NSW"}, {"type": "Principal Place of business", "address": "BLACKETT 2770 NSW", "suburb": "BLACKETT", "postcode": "2770", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704799244", "d": null}
-{"acn": "704799253", "d": null}
+{"acn": "704799244", "d": null, "r": 1}
+{"acn": "704799253", "d": null, "r": 1}
 {"acn": "704799262", "d": {"name": "ERGON PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "PRESTON 3072 VIC", "suburb": "PRESTON", "postcode": "3072", "state": "VIC"}, {"type": "Principal Place of business", "address": "PRESTON 3072 VIC", "suburb": "PRESTON", "postcode": "3072", "state": "VIC"}], "registrationDate": "2026-12-07"}}
-{"acn": "704799271", "d": null}
+{"acn": "704799271", "d": null, "r": 1}
 {"acn": "704799280", "d": {"name": "SYSTEMOPS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704799299", "d": {"name": "SHADECRAFT AUSTRALIA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799306", "d": {"name": "TIGERLAB", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704799315", "d": {"name": "SOMALUNA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704799324", "d": {"name": "CABLELOCK", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704799333", "d": null}
+{"acn": "704799333", "d": null, "r": 1}
 {"acn": "704799342", "d": {"name": "THE SEASONED YOUNG HOST", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704799351", "d": null}
-{"acn": "704799360", "d": null}
+{"acn": "704799351", "d": null, "r": 1}
+{"acn": "704799360", "d": null, "r": 1}
 {"acn": "704799379", "d": {"name": "A&M SUPPORT PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "AUBURN 2144 NSW", "suburb": "AUBURN", "postcode": "2144", "state": "NSW"}, {"type": "Principal Place of business", "address": "AUBURN 2144 NSW", "suburb": "AUBURN", "postcode": "2144", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704799388", "d": {"name": "TOONABLES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704799397", "d": {"name": "VESSELMATE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704799404", "d": null}
+{"acn": "704799404", "d": null, "r": 1}
 {"acn": "704799413", "d": {"name": "WHITESTONE REALTY CO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799422", "d": {"name": "FORAGE MERCHANT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704799431", "d": null}
+{"acn": "704799431", "d": null, "r": 1}
 {"acn": "704799440", "d": {"name": "MADE MONNY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799459", "d": {"name": "LHKL BUSINESS SERVICES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704799468", "d": null}
+{"acn": "704799468", "d": null, "r": 1}
 {"acn": "704799477", "d": {"name": "BLNK SUBDIVISIONS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "MANNING 6152 WA", "suburb": "MANNING", "postcode": "6152", "state": "WA"}, {"type": "Principal Place of business", "address": "MANNING 6152 WA", "suburb": "MANNING", "postcode": "6152", "state": "WA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704799486", "d": {"name": "BLNK SUBDIVISIONS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704799495", "d": {"name": "LIVITY MARGARET RIVER", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704799502", "d": null}
+{"acn": "704799502", "d": {"name": "ZZSMD PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "CROYDON 3136 VIC", "suburb": "CROYDON", "postcode": "3136", "state": "VIC"}, {"type": "Principal Place of business", "address": "CROYDON 3136 VIC", "suburb": "CROYDON", "postcode": "3136", "state": "VIC"}], "registrationDate": "2026-12-08"}, "r": 1}
 {"acn": "704799511", "d": {"name": "D & CO. ESTATE AGENTS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "CLYDE NORTH 3978 VIC", "suburb": "CLYDE NORTH", "postcode": "3978", "state": "VIC"}, {"type": "Principal Place of business", "address": "CLYDE NORTH 3978 VIC", "suburb": "CLYDE NORTH", "postcode": "3978", "state": "VIC"}], "registrationDate": "2026-12-07"}}
-{"acn": "704799520", "d": null}
+{"acn": "704799520", "d": null, "r": 1}
 {"acn": "704799539", "d": {"name": "TOMBSTONE THREADWORKS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704799548", "d": null}
+{"acn": "704799548", "d": null, "r": 1}
 {"acn": "704799557", "d": {"name": "THE KRONBERG GROUP PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "SYDNEY 2000 NSW", "suburb": "SYDNEY", "postcode": "2000", "state": "NSW"}, {"type": "Principal Place of business", "address": "SYDNEY 2000 NSW", "suburb": "SYDNEY", "postcode": "2000", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704799566", "d": {"name": "ROELI", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799575", "d": {"name": "NIN & KRISH HOLDINGS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "WEST PERTH 6005 WA", "suburb": "WEST PERTH", "postcode": "6005", "state": "WA"}, {"type": "Principal Place of business", "address": "ROCKVILLE 4350 QLD", "suburb": "ROCKVILLE", "postcode": "4350", "state": "QLD"}], "registrationDate": "2026-12-07"}}
-{"acn": "704799584", "d": null}
+{"acn": "704799584", "d": null, "r": 1}
 {"acn": "704799593", "d": {"name": "HOPE AND HANDS WORKSHOP", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799600", "d": {"name": "OFFSHORE FISHING INDEX", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799619", "d": {"name": "HANDY MANDY SERVICES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704799628", "d": null}
+{"acn": "704799628", "d": null, "r": 1}
 {"acn": "704799637", "d": {"name": "N T & D U SUPER FUND PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Superannuation Trustee Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "COBBITTY 2570 NSW", "suburb": "COBBITTY", "postcode": "2570", "state": "NSW"}, {"type": "Principal Place of business", "address": "COBBITTY 2570 NSW", "suburb": "COBBITTY", "postcode": "2570", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704799646", "d": {"name": "BUILTCOM PROJECTS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "BURWOOD 2134 NSW", "suburb": "BURWOOD", "postcode": "2134", "state": "NSW"}, {"type": "Principal Place of business", "address": "BURWOOD 2134 NSW", "suburb": "BURWOOD", "postcode": "2134", "state": "NSW"}], "registrationDate": "2026-12-07"}}
 {"acn": "704799655", "d": {"name": "YARRA & VINE MATCHMAKING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704799664", "d": {"name": "DAMAX FENCING PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "WEST PERTH 6005 WA", "suburb": "WEST PERTH", "postcode": "6005", "state": "WA"}, {"type": "Principal Place of business", "address": "KALAMUNDA 6076 WA", "suburb": "KALAMUNDA", "postcode": "6076", "state": "WA"}], "registrationDate": "2026-12-07"}}
 {"acn": "704799673", "d": {"name": "GAVIN ROSE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704799682", "d": null}
-{"acn": "704799691", "d": null}
+{"acn": "704799682", "d": null, "r": 1}
+{"acn": "704799691", "d": null, "r": 1}
 {"acn": "704799708", "d": {"name": "SMALL AI PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "NEW LAMBTON 2305 NSW", "suburb": "NEW LAMBTON", "postcode": "2305", "state": "NSW"}, {"type": "Principal Place of business", "address": "NEW LAMBTON 2305 NSW", "suburb": "NEW LAMBTON", "postcode": "2305", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704799717", "d": null}
-{"acn": "704799726", "d": null}
+{"acn": "704799717", "d": null, "r": 1}
+{"acn": "704799726", "d": null, "r": 1}
 {"acn": "704799735", "d": {"name": "NGARLUMA YARNDA MAYA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799744", "d": {"name": "EDIT TALENT MANAGEMENT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799753", "d": {"name": "CLOUD BREAK HIGHLANDS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
@@ -81822,30 +81822,30 @@
 {"acn": "704799771", "d": {"name": "SUNNY PHOTO MAGNETS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799780", "d": {"name": "JRS TRADES & SERVICES PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "SA", "addresses": [{"type": "Registered Office", "address": "ADELAIDE 5000 SA", "suburb": "ADELAIDE", "postcode": "5000", "state": "SA"}, {"type": "Principal Place of business", "address": "MOUNT BARKER JUNCTION 5251 SA", "suburb": "MOUNT BARKER JUNCTION", "postcode": "5251", "state": "SA"}], "registrationDate": "2026-12-08"}}
 {"acn": "704799799", "d": {"name": "ABC FERAL ANIMAL CONTROL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704799806", "d": null}
-{"acn": "704799815", "d": null}
+{"acn": "704799806", "d": null, "r": 1}
+{"acn": "704799815", "d": null, "r": 1}
 {"acn": "704799824", "d": {"name": "SREY MK BAKEHOUSE PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "OBERON 2787 NSW", "suburb": "OBERON", "postcode": "2787", "state": "NSW"}, {"type": "Principal Place of business", "address": "OBERON 2787 NSW", "suburb": "OBERON", "postcode": "2787", "state": "NSW"}], "registrationDate": "2026-12-07"}}
-{"acn": "704799833", "d": null}
+{"acn": "704799833", "d": null, "r": 1}
 {"acn": "704799842", "d": {"name": "LUX EXTERIOR CARE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "704799851", "d": {"name": "VEYMONT CO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799860", "d": {"name": "KINGDOM UNIFORMS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799879", "d": {"name": "NATASHA DOMAINS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799888", "d": {"name": "MARINE AUSTRALIA CO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704799897", "d": null}
+{"acn": "704799897", "d": null, "r": 1}
 {"acn": "704799904", "d": {"name": "AURA DETAILING PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "WOLLERT 3750 VIC", "suburb": "WOLLERT", "postcode": "3750", "state": "VIC"}, {"type": "Principal Place of business", "address": "WOLLERT 3750 VIC", "suburb": "WOLLERT", "postcode": "3750", "state": "VIC"}], "registrationDate": "2026-12-07"}}
-{"acn": "704799913", "d": null}
-{"acn": "704799922", "d": null}
+{"acn": "704799913", "d": null, "r": 1}
+{"acn": "704799922", "d": null, "r": 1}
 {"acn": "704799931", "d": {"name": "PRESTIGE RENEWABLE ENERGY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
 {"acn": "704799940", "d": {"name": "PRICKLY MOSES PRESS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "SYDNEY 2000 NSW", "suburb": "SYDNEY", "postcode": "2000", "state": "NSW"}, {"type": "Principal Place of business", "address": "PADDINGTON 2021 NSW", "suburb": "PADDINGTON", "postcode": "2021", "state": "NSW"}], "registrationDate": "2026-12-08"}}
-{"acn": "704799959", "d": null}
-{"acn": "704799968", "d": null}
+{"acn": "704799959", "d": null, "r": 1}
+{"acn": "704799968", "d": null, "r": 1}
 {"acn": "704799977", "d": {"name": "AVORA HOSPITALITY GROUP PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "SA", "addresses": [{"type": "Registered Office", "address": "COROMANDEL VALLEY 5051 SA", "suburb": "COROMANDEL VALLEY", "postcode": "5051", "state": "SA"}, {"type": "Principal Place of business", "address": "SEACLIFF 5049 SA", "suburb": "SEACLIFF", "postcode": "5049", "state": "SA"}], "registrationDate": "2026-12-07"}}
-{"acn": "704799986", "d": null}
+{"acn": "704799986", "d": null, "r": 1}
 {"acn": "704799995", "d": {"name": "BALL BUDDY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
-{"acn": "704800000", "d": null}
+{"acn": "704800000", "d": null, "r": 1}
 {"acn": "704800019", "d": {"name": "SYTE A", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-07"}}
-{"acn": "704800028", "d": null}
-{"acn": "704800037", "d": null}
+{"acn": "704800028", "d": null, "r": 1}
+{"acn": "704800037", "d": null, "r": 1}
 {"acn": "704800046", "d": {"name": "LUONG DUC TRAN PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "DEER PARK 3023 VIC", "suburb": "DEER PARK", "postcode": "3023", "state": "VIC"}, {"type": "Principal Place of business", "address": "DEER PARK 3023 VIC", "suburb": "DEER PARK", "postcode": "3023", "state": "VIC"}], "registrationDate": "2026-12-07"}}
 {"acn": "704800055", "d": null}
 {"acn": "704800064", "d": {"name": "VEYA EDUCATION ADVOCACY & CONSULTING PTY LTD.", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "SA", "addresses": [{"type": "Registered Office", "address": "CLEMENTS GAP 5523 SA", "suburb": "CLEMENTS GAP", "postcode": "5523", "state": "SA"}, {"type": "Principal Place of business", "address": "CLEMENTS GAP 5523 SA", "suburb": "CLEMENTS GAP", "postcode": "5523", "state": "SA"}], "registrationDate": "2026-12-07"}}
@@ -104811,93 +104811,184 @@
 {"acn": "705029689", "d": {"name": "CHOMER PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "BULIMBA 4171 QLD", "suburb": "BULIMBA", "postcode": "4171", "state": "QLD"}, {"type": "Principal Place of business", "address": "BULIMBA 4171 QLD", "suburb": "BULIMBA", "postcode": "4171", "state": "QLD"}], "registrationDate": "2026-12-15"}}
 {"acn": "705029698", "d": {"name": "HEAT PLUMBING & GAS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705029705", "d": null}
+{"acn": "705029714", "d": null}
 {"acn": "705029723", "d": {"name": "RR KEBABS & MORE PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "ABERGLASSLYN 2320 NSW", "suburb": "ABERGLASSLYN", "postcode": "2320", "state": "NSW"}, {"type": "Principal Place of business", "address": "ABERGLASSLYN 2320 NSW", "suburb": "ABERGLASSLYN", "postcode": "2320", "state": "NSW"}], "registrationDate": "2026-12-15"}}
+{"acn": "705029732", "d": {"name": "WALKING FOOTBALL REFEREES ASSOCIATION AUSTRALIA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705029741", "d": null}
+{"acn": "705029750", "d": {"name": "HELIDON SANDSTONE AND BULK LANDSCAPE SUPPLIES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705029769", "d": {"name": "EMI CLIMATE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705029778", "d": {"name": "ON YOUR BUDGET", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705029787", "d": {"name": "LG FINANCE PARTNERS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705029796", "d": {"name": "L.I.K.E. DANCE STUDIO SYDNEY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705029803", "d": {"name": "INNOVATE EVERYTHING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705029812", "d": {"name": "ONOSAICARE SUPPORT SERVICES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705029821", "d": {"name": "BLOODSTOCK HUB", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705029830", "d": {"name": "GLENELG BLUE POWER", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705029849", "d": {"name": "BEYOND THE ROSTER", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705029858", "d": null}
 {"acn": "705029867", "d": null}
+{"acn": "705029876", "d": null}
 {"acn": "705029885", "d": {"name": "REVITALIZE CARPET AND PRESSURE CLEANING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705029894", "d": {"name": "NOVUS RETAIL GROUP", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705029901", "d": {"name": "THE LOTIS CLUB PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "LEEMING 6149 WA", "suburb": "LEEMING", "postcode": "6149", "state": "WA"}, {"type": "Principal Place of business", "address": "LANDSDALE 6065 WA", "suburb": "LANDSDALE", "postcode": "6065", "state": "WA"}], "registrationDate": "2026-12-15"}}
+{"acn": "705029910", "d": {"name": "NOOKLY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705029929", "d": {"name": "BRIGHT-NEX MEDTECH SOLUTIONS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705029938", "d": null}
 {"acn": "705029947", "d": {"name": "LOCAL STRATA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705029956", "d": {"name": "PERCH PARCEL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705029965", "d": {"name": "SHEEFAH", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705029974", "d": {"name": "WESTSIDE CONTAINER CO.", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705029983", "d": {"name": "SHORTLIST ADHD", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705029992", "d": {"name": "PRESENCE BROADCAST", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705030002", "d": {"name": "TWO & BEYOND", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705030011", "d": {"name": "WHAT DATA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705030020", "d": {"name": "BAS CORPORATE ADVISORY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030039", "d": {"name": "FIREVISION HOLDINGS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "BALLINA 2478 NSW", "suburb": "BALLINA", "postcode": "2478", "state": "NSW"}, {"type": "Principal Place of business", "address": "BALLINA 2478 NSW", "suburb": "BALLINA", "postcode": "2478", "state": "NSW"}], "registrationDate": "2026-12-15"}}
 {"acn": "705030048", "d": {"name": "KING DAVID LOGISCTICS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705030057", "d": {"name": "FLAUTA HARPA SUSSURRI", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705030066", "d": {"name": "MY MIST & CO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030075", "d": {"name": "AMA SOCIAL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705030084", "d": {"name": "CLO OPERATIONS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "PRAHRAN 3181 VIC", "suburb": "PRAHRAN", "postcode": "3181", "state": "VIC"}, {"type": "Principal Place of business", "address": "PRAHRAN 3181 VIC", "suburb": "PRAHRAN", "postcode": "3181", "state": "VIC"}], "registrationDate": "2026-12-15"}}
+{"acn": "705030093", "d": null}
 {"acn": "705030100", "d": {"name": "KAYA & CO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030119", "d": {"name": "VALUE THE LOT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705030128", "d": {"name": "LIFE UNDER CONTROL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030137", "d": {"name": "PB CLUBHOUSE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705030146", "d": {"name": "RABBITYLABS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705030155", "d": {"name": "KC ENCHANTED TOUCH CLEANING SERVICES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705030164", "d": {"name": "SW PROJECTS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030173", "d": {"name": "WINTON TECH", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705030182", "d": {"name": "SOM'S KITCHEN", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030191", "d": {"name": "SUNCOAST STANDARD", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705030208", "d": {"name": "TIDY RUBBISH REMOVALS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030217", "d": {"name": "WHARTON PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "GOLDEN BEACH 4551 QLD", "suburb": "GOLDEN BEACH", "postcode": "4551", "state": "QLD"}, {"type": "Principal Place of business", "address": "GOLDEN BEACH 4551 QLD", "suburb": "GOLDEN BEACH", "postcode": "4551", "state": "QLD"}], "registrationDate": "2026-12-15"}}
 {"acn": "705030226", "d": null}
+{"acn": "705030235", "d": null}
 {"acn": "705030244", "d": null}
+{"acn": "705030253", "d": {"name": "MBP POOLS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705030262", "d": {"name": "PHASEWISE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705030271", "d": {"name": "MEGA PLUMBING GROUP QLD PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "AIRPORT WEST 3042 VIC", "suburb": "AIRPORT WEST", "postcode": "3042", "state": "VIC"}, {"type": "Principal Place of business", "address": "BOONDALL 4034 QLD", "suburb": "BOONDALL", "postcode": "4034", "state": "QLD"}], "registrationDate": "2026-12-15"}}
 {"acn": "705030280", "d": {"name": "DMK FAMILY PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "SA", "addresses": [{"type": "Registered Office", "address": "ADELAIDE 5000 SA", "suburb": "ADELAIDE", "postcode": "5000", "state": "SA"}, {"type": "Principal Place of business", "address": "ST AGNES 5097 SA", "suburb": "ST AGNES", "postcode": "5097", "state": "SA"}], "registrationDate": "2026-12-15"}}
+{"acn": "705030299", "d": {"name": "SALAR AUTO PARTS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705030306", "d": {"name": "DISTURB THE DAISIES", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030315", "d": {"name": "TASTEILYA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705030324", "d": {"name": "BEE THERE SENIORS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030333", "d": {"name": "HI RANGE DIESEL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705030342", "d": {"name": "RG&NB CAPITAL PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "GORDON 2072 NSW", "suburb": "GORDON", "postcode": "2072", "state": "NSW"}, {"type": "Principal Place of business", "address": "GORDON 2072 NSW", "suburb": "GORDON", "postcode": "2072", "state": "NSW"}], "registrationDate": "2026-12-15"}}
+{"acn": "705030351", "d": null}
 {"acn": "705030360", "d": null}
+{"acn": "705030379", "d": null}
 {"acn": "705030388", "d": {"name": "SNT SERVICES PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "PIMPAMA 4209 QLD", "suburb": "PIMPAMA", "postcode": "4209", "state": "QLD"}, {"type": "Principal Place of business", "address": "PIMPAMA 4209 QLD", "suburb": "PIMPAMA", "postcode": "4209", "state": "QLD"}], "registrationDate": "2026-12-15"}}
+{"acn": "705030397", "d": null}
 {"acn": "705030404", "d": null}
+{"acn": "705030413", "d": {"name": "YMIR GREEN INVESTMENT LIMITED", "type": "Nonc", "class": "-", "subClass": "-", "status": "Not Registered-Organisations Of Type 'Nonc','Nret'", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705030422", "d": null}
+{"acn": "705030431", "d": {"name": "CANABELLE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705030440", "d": {"name": "MANAS FLOW LABS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030459", "d": {"name": "NEWSUN CAPITAL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705030468", "d": {"name": "HIREVARY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705030477", "d": {"name": "WORKSANTA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705030486", "d": null}
+{"acn": "705030495", "d": null}
 {"acn": "705030502", "d": {"name": "TERRITORY PRIDE PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NT", "addresses": [{"type": "Registered Office", "address": "MUIRHEAD 0810 NT", "suburb": "MUIRHEAD", "postcode": "0810", "state": "NT"}, {"type": "Principal Place of business", "address": "MUIRHEAD 0810 NT", "suburb": "MUIRHEAD", "postcode": "0810", "state": "NT"}], "registrationDate": "2026-12-15"}}
+{"acn": "705030511", "d": null}
 {"acn": "705030520", "d": {"name": "T CURATED CO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030539", "d": null}
 {"acn": "705030548", "d": {"name": "LANG GANG INTERNATIONAL PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "DONCASTER 3108 VIC", "suburb": "DONCASTER", "postcode": "3108", "state": "VIC"}, {"type": "Principal Place of business", "address": "DONCASTER 3108 VIC", "suburb": "DONCASTER", "postcode": "3108", "state": "VIC"}], "registrationDate": "2026-12-15"}}
+{"acn": "705030557", "d": {"name": "DISTANT SHORES GOLF", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705030566", "d": {"name": "NQ POOL PEBBLING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030575", "d": {"name": "VANTA KITCHENS & JOINERY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705030584", "d": null}
+{"acn": "705030593", "d": null}
 {"acn": "705030600", "d": {"name": "BUILD RULES PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "NORTH KELLYVILLE 2155 NSW", "suburb": "NORTH KELLYVILLE", "postcode": "2155", "state": "NSW"}, {"type": "Principal Place of business", "address": "NORTH KELLYVILLE 2155 NSW", "suburb": "NORTH KELLYVILLE", "postcode": "2155", "state": "NSW"}], "registrationDate": "2026-12-15"}}
+{"acn": "705030619", "d": null}
 {"acn": "705030628", "d": {"name": "SOMCHAI CUES AUSTRALIA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705030637", "d": null}
 {"acn": "705030646", "d": {"name": "HEART AND HOPE SUPPORT PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "MOUNT COTTON 4165 QLD", "suburb": "MOUNT COTTON", "postcode": "4165", "state": "QLD"}, {"type": "Principal Place of business", "address": "MOUNT COTTON 4165 QLD", "suburb": "MOUNT COTTON", "postcode": "4165", "state": "QLD"}], "registrationDate": "2026-12-15"}}
+{"acn": "705030655", "d": {"name": "HEART AND HOPE SUPPORT", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705030664", "d": {"name": "KINDA HOME CO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030673", "d": {"name": "KEEPUPWITHKK", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705030682", "d": null}
+{"acn": "705030691", "d": null}
 {"acn": "705030708", "d": {"name": "YOO&KWON MANAGEMENT PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "QLD", "addresses": [{"type": "Registered Office", "address": "WISHART 4122 QLD", "suburb": "WISHART", "postcode": "4122", "state": "QLD"}, {"type": "Principal Place of business", "address": "WISHART 4122 QLD", "suburb": "WISHART", "postcode": "4122", "state": "QLD"}], "registrationDate": "2026-12-15"}}
+{"acn": "705030717", "d": {"name": "GRACE AND POISE CLOSET", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705030726", "d": {"name": "PETWIGGLE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705030735", "d": {"name": "MINING PUMPS AND PARTS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705030744", "d": {"name": "RIDNA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705030753", "d": null}
 {"acn": "705030762", "d": null}
+{"acn": "705030771", "d": null}
 {"acn": "705030780", "d": {"name": "COMPLIANCHECK", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705030799", "d": null}
 {"acn": "705030806", "d": {"name": "MODOOROOTS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705030815", "d": null}
 {"acn": "705030824", "d": {"name": "SL CONNECT PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "NORTH LAKE 6163 WA", "suburb": "NORTH LAKE", "postcode": "6163", "state": "WA"}, {"type": "Principal Place of business", "address": "NORTH LAKE 6163 WA", "suburb": "NORTH LAKE", "postcode": "6163", "state": "WA"}], "registrationDate": "2026-12-15"}}
+{"acn": "705030833", "d": null}
 {"acn": "705030842", "d": {"name": "DISTANT SHORES TRAVE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705030851", "d": null}
 {"acn": "705030860", "d": null}
+{"acn": "705030879", "d": {"name": "FINTELLO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705030888", "d": null}
+{"acn": "705030897", "d": null}
 {"acn": "705030904", "d": null}
+{"acn": "705030913", "d": {"name": "SHUSAN MEDICAL GROUP PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "BROADMEADOWS 3047 VIC", "suburb": "BROADMEADOWS", "postcode": "3047", "state": "VIC"}, {"type": "Principal Place of business", "address": "BROADMEADOWS 3047 VIC", "suburb": "BROADMEADOWS", "postcode": "3047", "state": "VIC"}], "registrationDate": "2026-12-15"}}
 {"acn": "705030922", "d": null}
+{"acn": "705030931", "d": null}
 {"acn": "705030940", "d": null}
+{"acn": "705030959", "d": null}
 {"acn": "705030968", "d": {"name": "NEW ENERGY COMMERCIAL PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "BALWYN 3103 VIC", "suburb": "BALWYN", "postcode": "3103", "state": "VIC"}, {"type": "Principal Place of business", "address": "BALWYN 3103 VIC", "suburb": "BALWYN", "postcode": "3103", "state": "VIC"}], "registrationDate": "2026-12-15"}}
+{"acn": "705030977", "d": {"name": "CAVAN AUTO AUSTRALIA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
 {"acn": "705030986", "d": {"name": "ANKETO PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "NSW", "addresses": [{"type": "Registered Office", "address": "SURRY HILLS 2010 NSW", "suburb": "SURRY HILLS", "postcode": "2010", "state": "NSW"}, {"type": "Principal Place of business", "address": "KELLYVILLE 2155 NSW", "suburb": "KELLYVILLE", "postcode": "2155", "state": "NSW"}], "registrationDate": "2026-12-15"}}
+{"acn": "705030995", "d": {"name": "COMPLIANCHECK", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705031009", "d": {"name": "GIGGLE & GLUE", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
+{"acn": "705031018", "d": {"name": "MATERIAL CHARACTERIZATION", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705031027", "d": {"name": "SHOPMIND", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
+{"acn": "705031036", "d": {"name": "CERTIFIED TRANSLATION AUSTRALIA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
 {"acn": "705031045", "d": {"name": "HINTERLAND STONE AND ENVIRONMENTAL SOLUTIONS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
+{"acn": "705031054", "d": null}
 {"acn": "705031063", "d": {"name": "MINIHAUS SMP", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
+{"acn": "705031072", "d": {"name": "FIND MY CRYPTO", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
 {"acn": "705031081", "d": null}
+{"acn": "705031090", "d": {"name": "AROMA SHOP", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
 {"acn": "705031107", "d": null}
+{"acn": "705031116", "d": null}
 {"acn": "705031125", "d": null}
+{"acn": "705031134", "d": {"name": "CUPPLES INVESTMENTS PTY. LTD.", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Superannuation Trustee Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "PRAHRAN 3181 VIC", "suburb": "PRAHRAN", "postcode": "3181", "state": "VIC"}, {"type": "Principal Place of business", "address": "PRAHRAN 3181 VIC", "suburb": "PRAHRAN", "postcode": "3181", "state": "VIC"}], "registrationDate": "2026-12-16"}}
 {"acn": "705031143", "d": null}
+{"acn": "705031152", "d": {"name": "MERIDIUM PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "DONCASTER EAST 3109 VIC", "suburb": "DONCASTER EAST", "postcode": "3109", "state": "VIC"}, {"type": "Principal Place of business", "address": "DONCASTER EAST 3109 VIC", "suburb": "DONCASTER EAST", "postcode": "3109", "state": "VIC"}], "registrationDate": "2026-12-16"}}
 {"acn": "705031161", "d": null}
+{"acn": "705031170", "d": {"name": "LATHER CLOTHING PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "MIRRABOOKA 6061 WA", "suburb": "MIRRABOOKA", "postcode": "6061", "state": "WA"}, {"type": "Principal Place of business", "address": "MIRRABOOKA 6061 WA", "suburb": "MIRRABOOKA", "postcode": "6061", "state": "WA"}], "registrationDate": "2026-12-16"}}
 {"acn": "705031189", "d": {"name": "LATHER AUSTRALIA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
+{"acn": "705031198", "d": {"name": "DISTANT SHORES TRAVEL", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
 {"acn": "705031205", "d": null}
+{"acn": "705031214", "d": null}
 {"acn": "705031223", "d": {"name": "AST MEDICAL EQUIPMENT PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "WERRIBEE 3030 VIC", "suburb": "WERRIBEE", "postcode": "3030", "state": "VIC"}, {"type": "Principal Place of business", "address": "WERRIBEE 3030 VIC", "suburb": "WERRIBEE", "postcode": "3030", "state": "VIC"}], "registrationDate": "2026-12-16"}}
+{"acn": "705031232", "d": {"name": "REZOLVE WEB", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705031241", "d": null}
+{"acn": "705031250", "d": null}
 {"acn": "705031269", "d": null}
+{"acn": "705031278", "d": null}
 {"acn": "705031287", "d": null}
+{"acn": "705031296", "d": {"name": "AETHER LININGS PTY LTD", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "SA", "addresses": [{"type": "Registered Office", "address": "NEWTON 5074 SA", "suburb": "NEWTON", "postcode": "5074", "state": "SA"}, {"type": "Principal Place of business", "address": "NEWTON 5074 SA", "suburb": "NEWTON", "postcode": "5074", "state": "SA"}], "registrationDate": "2026-12-16"}}
 {"acn": "705031303", "d": {"name": "AETHER LININGS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705031312", "d": {"name": "ARDIO LIVING", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705031321", "d": {"name": "AUSTRALIAN-SINO YOUTH INNOVATION CENTRE INC.", "type": "Associations", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-15"}}
+{"acn": "705031330", "d": {"name": "LIVNEASY", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
 {"acn": "705031349", "d": {"name": "FIDACTA", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705031358", "d": null}
 {"acn": "705031367", "d": {"name": "GUT FEELING DIETETICS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
+{"acn": "705031376", "d": {"name": "ULTIMATE CAR DETAILING & CERAMIC PROTECTION", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
 {"acn": "705031385", "d": {"name": "BAY 44 AUTOWORKS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705031394", "d": {"name": "MODERN BUSINESS AI SOLUTIONS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
 {"acn": "705031401", "d": {"name": "TIGHE MAINTENANCE AND REPAIRS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705031410", "d": null}
 {"acn": "705031429", "d": null}
+{"acn": "705031438", "d": {"name": "TERRAVOLT RENEWABLES PROPRIETARY LTD.", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "VIC", "addresses": [{"type": "Registered Office", "address": "WERRIBEE 3030 VIC", "suburb": "WERRIBEE", "postcode": "3030", "state": "VIC"}, {"type": "Principal Place of business", "address": "WERRIBEE 3030 VIC", "suburb": "WERRIBEE", "postcode": "3030", "state": "VIC"}], "registrationDate": "2026-12-16"}}
 {"acn": "705031447", "d": {"name": "BECAUSE MUSIC", "type": "Business Names", "class": "-", "subClass": "-", "status": "Pending Registration", "incorporationState": null, "addresses": null, "registrationDate": null}}
+{"acn": "705031456", "d": {"name": "BBH FAIRFIELD CENTRAL SHOP T5", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
 {"acn": "705031465", "d": null}
+{"acn": "705031474", "d": null}
 {"acn": "705031483", "d": {"name": "WEST COAST COLLECTION PTY LTD.", "type": "Australian Proprietary Company", "class": "Limited By Shares", "subClass": "Proprietary Company", "status": "Registered", "incorporationState": "WA", "addresses": [{"type": "Registered Office", "address": "BELMONT 6104 WA", "suburb": "BELMONT", "postcode": "6104", "state": "WA"}, {"type": "Principal Place of business", "address": "KARRINYUP 6018 WA", "suburb": "KARRINYUP", "postcode": "6018", "state": "WA"}], "registrationDate": "2026-12-16"}}
+{"acn": "705031492", "d": {"name": "PEOPLE FIRST FITNESS", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
 {"acn": "705031509", "d": {"name": "GARAGE DOOR NEAR ME", "type": "Business Names", "class": "-", "subClass": "-", "status": "Registered", "incorporationState": null, "addresses": null, "registrationDate": "2026-12-16"}}
+{"acn": "705031518", "d": {"name": "HAUS 9", "type": "Business Names", "class": "-", "subClass": "-", "status": "Removed", "incorporationState": null, "addresses": null, "registrationDate": null}}
