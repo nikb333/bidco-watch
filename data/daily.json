@@ -268,45 +268,6 @@
      "first_seen": "2026-12-15T12:54:06+00:00"
     }
    ]
-  },
-  {
-   "stem": "FIRE PROTECTION",
-   "first": "2026-12-09",
-   "has_bidco": true,
-   "finco": true,
-   "phased": false,
-   "members": [
-    {
-     "acn": "704858033",
-     "name": "FIRE PROTECTION HOLDCO PTY LTD",
-     "date": "2026-12-09",
-     "role": "HOLDCO",
-     "suburb": "SYDNEY",
-     "state": "NSW",
-     "via": "API",
-     "first_seen": "2026-12-09T13:00:17+00:00"
-    },
-    {
-     "acn": "704858739",
-     "name": "FIRE PROTECTION FINCO PTY LTD",
-     "date": "2026-12-09",
-     "role": "FINCO",
-     "suburb": "SYDNEY",
-     "state": "NSW",
-     "via": "API",
-     "first_seen": "2026-12-09T13:00:17+00:00"
-    },
-    {
-     "acn": "704860300",
-     "name": "FIRE PROTECTION BIDCO PTY LTD",
-     "date": "2026-12-09",
-     "role": "BIDCO",
-     "suburb": "SYDNEY",
-     "state": "NSW",
-     "via": "API",
-     "first_seen": "2026-12-09T13:00:17+00:00"
-    }
-   ]
   }
  ],
  "singles": [
@@ -331,66 +292,6 @@
    "state": "VIC",
    "via": "API",
    "first_seen": "2026-12-15T12:54:06+00:00"
-  },
-  {
-   "acn": "704882173",
-   "name": "GEOS HOLD CO PTY LTD",
-   "date": "2026-12-10",
-   "role": "HOLDCO",
-   "suburb": "MELBOURNE",
-   "state": "VIC",
-   "via": "API",
-   "first_seen": "2026-12-10T13:00:16+00:00"
-  },
-  {
-   "acn": "704847129",
-   "name": "CRIMSAFE AUSTRALIA HOLDCO PTY LTD",
-   "date": "2026-12-09",
-   "role": "HOLDCO",
-   "suburb": "BELROSE",
-   "state": "NSW",
-   "via": "API",
-   "first_seen": "2026-12-08T23:53:36+00:00"
-  },
-  {
-   "acn": "704860346",
-   "name": "WINDY PLAINS FINCO PTY LTD",
-   "date": "2026-12-09",
-   "role": "FINCO",
-   "suburb": "SYDNEY",
-   "state": "NSW",
-   "via": "API",
-   "first_seen": "2026-12-09T13:00:17+00:00"
-  },
-  {
-   "acn": "704871465",
-   "name": "ALLIED HOLD CO PTY LTD",
-   "date": "2026-12-09",
-   "role": "HOLDCO",
-   "suburb": "WANGARA",
-   "state": "WA",
-   "via": "API",
-   "first_seen": "2026-12-09T13:00:17+00:00"
-  },
-  {
-   "acn": "704819812",
-   "name": "DT HOLDCO WA PTY LTD",
-   "date": "2026-12-08",
-   "role": "HOLDCO",
-   "suburb": "HENDERSON",
-   "state": "WA",
-   "via": "API",
-   "first_seen": "2026-12-08T19:46:46+00:00"
-  },
-  {
-   "acn": "704797400",
-   "name": "RC HOLDCO WA PTY LTD",
-   "date": "2026-12-07",
-   "role": "HOLDCO",
-   "suburb": "HENDERSON",
-   "state": "WA",
-   "via": "API",
-   "first_seen": "2026-12-07T08:49:31+00:00"
   }
  ]
 }
