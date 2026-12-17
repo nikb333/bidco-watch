@@ -3333,5 +3333,29 @@
   "stem": "HERMES",
   "suburb": "DARLINGHURST",
   "via": "API"
+ },
+ "705086933": {
+  "acn": "705086933",
+  "date": "2026-12-17",
+  "first_seen": "2026-12-17T10:10:48+00:00",
+  "in_register": false,
+  "name": "PRISM BIDCO PTY LTD",
+  "role": "BIDCO",
+  "state": "NSW",
+  "stem": "PRISM",
+  "suburb": "SYDNEY",
+  "via": "API"
+ },
+ "705087225": {
+  "acn": "705087225",
+  "date": "2026-12-17",
+  "first_seen": "2026-12-17T10:10:48+00:00",
+  "in_register": false,
+  "name": "OA GP2 SUB BIDCO PTY LTD",
+  "role": "BIDCO",
+  "state": "VIC",
+  "stem": "OA GP2 SUB",
+  "suburb": "SOUTH YARRA",
+  "via": "API"
  }
 }
