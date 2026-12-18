@@ -3357,5 +3357,89 @@
   "stem": "OA GP2 SUB",
   "suburb": "SOUTH YARRA",
   "via": "API"
+ },
+ "705105559": {
+  "acn": "705105559",
+  "date": "2026-12-18",
+  "first_seen": "2026-12-18T13:00:19+00:00",
+  "in_register": false,
+  "name": "RSE AUSTRALIA BIDCO PTY LTD",
+  "role": "BIDCO",
+  "state": "WA",
+  "stem": "RSE AUSTRALIA",
+  "suburb": "OSBORNE PARK",
+  "via": "API"
+ },
+ "705105942": {
+  "acn": "705105942",
+  "date": "2026-12-18",
+  "first_seen": "2026-12-18T13:00:19+00:00",
+  "in_register": false,
+  "name": "GIP TONY HOLDING FINCO PTY LTD",
+  "role": "FINCO",
+  "state": "NSW",
+  "stem": "GIP TONY",
+  "suburb": "SYDNEY",
+  "via": "API"
+ },
+ "705107491": {
+  "acn": "705107491",
+  "date": "2026-12-18",
+  "first_seen": "2026-12-18T13:00:19+00:00",
+  "in_register": false,
+  "name": "COROP SOLAR FARM MID CO PTY LTD",
+  "role": "MIDCO",
+  "state": "VIC",
+  "stem": "COROP SOLAR FARM",
+  "suburb": "CREMORNE",
+  "via": "API"
+ },
+ "705121071": {
+  "acn": "705121071",
+  "date": "2026-12-18",
+  "first_seen": "2026-12-18T13:00:19+00:00",
+  "in_register": false,
+  "name": "CTC HOLD CO PTY LTD",
+  "role": "HOLDCO",
+  "state": "QLD",
+  "stem": "CTC",
+  "suburb": "ASHMORE",
+  "via": "API"
+ },
+ "705121357": {
+  "acn": "705121357",
+  "date": "2026-12-18",
+  "first_seen": "2026-12-18T13:00:19+00:00",
+  "in_register": false,
+  "name": "ORIANA HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "NSW",
+  "stem": "ORIANA",
+  "suburb": "SYDNEY",
+  "via": "API"
+ },
+ "705122541": {
+  "acn": "705122541",
+  "date": "2026-12-18",
+  "first_seen": "2026-12-18T13:00:19+00:00",
+  "in_register": false,
+  "name": "ORIANA MIDCO PTY LTD",
+  "role": "MIDCO",
+  "state": "NSW",
+  "stem": "ORIANA",
+  "suburb": "SYDNEY",
+  "via": "API"
+ },
+ "705122943": {
+  "acn": "705122943",
+  "date": "2026-12-18",
+  "first_seen": "2026-12-18T13:00:19+00:00",
+  "in_register": false,
+  "name": "ORIANA BIDCO PTY LTD",
+  "role": "BIDCO",
+  "state": "NSW",
+  "stem": "ORIANA",
+  "suburb": "SYDNEY",
+  "via": "API"
  }
 }
