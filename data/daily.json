@@ -1,8 +1,8 @@
 {
  "run": {
-  "started_utc": "2026-12-18T15:27:56+00:00",
-  "finished_utc": "2026-12-18T15:43:00+00:00",
-  "elapsed_min": 15.1,
+  "started_utc": "2026-12-19T13:00:31+00:00",
+  "finished_utc": "2026-12-19T13:06:17+00:00",
+  "elapsed_min": 5.8,
   "status": "ok",
   "error": "",
   "frontier_base": 70513150,
@@ -10,14 +10,14 @@
    "704931500",
    "705131504"
   ],
-  "slots_swept": 435,
-  "slots_queued": 436,
+  "slots_swept": 158,
+  "slots_queued": 158,
   "slots_left": 0,
   "gaps_queued": 0,
-  "recheck_queued": 279,
-  "companies": 29739,
+  "recheck_queued": 1,
+  "companies": 29657,
   "trailing_slots": 20000,
-  "slots_errored": 1,
+  "slots_errored": 0,
   "ledger_new": 0,
   "ledger_waiting": 15,
   "ledger_in_register": 251,
@@ -27,10 +27,10 @@
    "slots": 20001,
    "checked": 20001,
    "remaining": 0,
-   "companies": 5551,
+   "companies": 5523,
    "register_known": true,
    "register_to_acn": "704957862",
-   "slots_per_day": 2887,
+   "slots_per_day": 2862,
    "rate_per_min": 48,
    "run_minutes": 335,
    "zones": [
@@ -43,9 +43,9 @@
      "slots": 20001,
      "checked": 20001,
      "remaining": 0,
-     "days": 6.9,
+     "days": 7.0,
      "covered_by_register": 2637,
-     "companies": 5551
+     "companies": 5523
     }
    ],
    "passes": [
@@ -75,18 +75,18 @@
      "label": "Second look at empty slots",
      "from_acn": "704281505",
      "to_acn": "704931500",
-     "total": 1,
-     "outstanding": 1,
+     "total": 11,
+     "outstanding": 11,
      "bands": [
       {
        "band": "20k-27k back",
-       "outstanding": 0,
+       "outstanding": 11,
        "from_acn": "704861503",
        "to_acn": "704931500"
       },
       {
        "band": "72k-85k back",
-       "outstanding": 1,
+       "outstanding": 0,
        "from_acn": "704281505",
        "to_acn": "704411503"
       }
@@ -99,8 +99,8 @@
      "label": "Shelf companies, re-queried",
      "from_acn": "",
      "to_acn": "",
-     "total": 157,
-     "outstanding": 157,
+     "total": 74,
+     "outstanding": 74,
      "rolling": true,
      "why": "Companies registered under a numeric placeholder name and renamed later - re-asked for 120 days. This never reaches zero by design; it is a rolling window, not a backlog."
     }
