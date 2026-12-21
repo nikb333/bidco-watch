@@ -3441,5 +3441,77 @@
   "stem": "ORIANA",
   "suburb": "SYDNEY",
   "via": "API"
+ },
+ "705159655": {
+  "acn": "705159655",
+  "date": "2026-12-21",
+  "first_seen": "2026-12-21T13:00:23+00:00",
+  "in_register": false,
+  "name": "TILES HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "VIC",
+  "stem": "TILES",
+  "suburb": "MELBOURNE",
+  "via": "API"
+ },
+ "705160194": {
+  "acn": "705160194",
+  "date": "2026-12-21",
+  "first_seen": "2026-12-21T13:00:23+00:00",
+  "in_register": false,
+  "name": "TILES BIDCO PTY LTD",
+  "role": "BIDCO",
+  "state": "VIC",
+  "stem": "TILES",
+  "suburb": "MELBOURNE",
+  "via": "API"
+ },
+ "705168789": {
+  "acn": "705168789",
+  "date": "2026-12-21",
+  "first_seen": "2026-12-21T13:00:23+00:00",
+  "in_register": false,
+  "name": "AIRTRUNK MEL2 FINCO PTY LTD",
+  "role": "FINCO",
+  "state": "NSW",
+  "stem": "AIRTRUNK MEL2",
+  "suburb": "NORTH SYDNEY",
+  "via": "API"
+ },
+ "705170814": {
+  "acn": "705170814",
+  "date": "2026-12-21",
+  "first_seen": "2026-12-21T13:00:23+00:00",
+  "in_register": false,
+  "name": "CFT HOLD CO PTY LTD",
+  "role": "HOLDCO",
+  "state": "TAS",
+  "stem": "CFT",
+  "suburb": "DEVONPORT",
+  "via": "API"
+ },
+ "705173995": {
+  "acn": "705173995",
+  "date": "2026-12-21",
+  "first_seen": "2026-12-21T13:00:23+00:00",
+  "in_register": false,
+  "name": "REGIONNET (HOLDCO) PTY LTD",
+  "role": "HOLDCO",
+  "state": "WA",
+  "stem": "REGIONNET",
+  "suburb": "EAST PERTH",
+  "via": "API"
+ },
+ "705175864": {
+  "acn": "705175864",
+  "date": "2026-12-21",
+  "first_seen": "2026-12-21T13:00:23+00:00",
+  "in_register": false,
+  "name": "REGIONNET (BIDCO) PTY LTD",
+  "role": "BIDCO",
+  "state": "WA",
+  "stem": "REGIONNET",
+  "suburb": "EAST PERTH",
+  "via": "API"
  }
 }
