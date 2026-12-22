@@ -1,36 +1,36 @@
 {
  "run": {
-  "started_utc": "2026-12-21T13:00:23+00:00",
-  "finished_utc": "2026-12-21T15:37:11+00:00",
-  "elapsed_min": 156.8,
+  "started_utc": "2026-12-22T10:41:18+00:00",
+  "finished_utc": "2026-12-22T13:13:45+00:00",
+  "elapsed_min": 152.5,
   "status": "ok",
   "error": "",
-  "frontier_base": 70518149,
+  "frontier_base": 70521149,
   "window": [
-   "705149506",
-   "705181497"
+   "705181504",
+   "705211490"
   ],
-  "slots_swept": 4654,
-  "slots_queued": 4656,
+  "slots_swept": 4530,
+  "slots_queued": 4532,
   "slots_left": 0,
   "gaps_queued": 2,
-  "recheck_queued": 1370,
-  "companies": 30296,
+  "recheck_queued": 1442,
+  "companies": 30289,
   "trailing_slots": 20000,
   "slots_errored": 2,
-  "ledger_new": 6,
-  "ledger_waiting": 21,
-  "ledger_in_register": 251,
+  "ledger_new": 4,
+  "ledger_waiting": 10,
+  "ledger_in_register": 266,
   "coverage": {
-   "from_acn": "704949502",
-   "to_acn": "705181497",
-   "slots": 23200,
-   "checked": 23198,
+   "from_acn": "704981500",
+   "to_acn": "705211490",
+   "slots": 23000,
+   "checked": 22998,
    "remaining": 2,
-   "companies": 6347,
+   "companies": 6395,
    "register_known": true,
-   "register_to_acn": "704957862",
-   "slots_per_day": 2757,
+   "register_to_acn": "705150410",
+   "slots_per_day": 2773,
    "rate_per_min": 48,
    "run_minutes": 335,
    "zones": [
@@ -38,27 +38,27 @@
      "key": "new",
      "label": "New registrations",
      "why": "Everything registered since the last finished sweep. These go to the front of the queue on every run, so this should sit at or near 100%. Note what 'checked' means: the slot has been looked at once. A company that registers into a slot an earlier run already found empty is caught by the re-check in the next pass, not here.",
-     "from_acn": "705149506",
-     "to_acn": "705181497",
-     "slots": 3200,
-     "checked": 3200,
+     "from_acn": "705181504",
+     "to_acn": "705211490",
+     "slots": 3000,
+     "checked": 3000,
      "remaining": 0,
-     "days": 1.2,
+     "days": 1.1,
      "covered_by_register": 0,
-     "companies": 850
+     "companies": 895
     },
     {
      "key": "catchup",
      "label": "Back-fill of older slots",
      "why": "Slots an earlier run ran out of clock before reaching, plus a second look at slots that came back empty - ACNs are handed out ahead of use, so an empty slot can fill in later. Deliberately queued behind the new slots: if a run runs short, this is the right thing to lose.",
-     "from_acn": "704949502",
-     "to_acn": "705149499",
+     "from_acn": "704981500",
+     "to_acn": "705181497",
      "slots": 20000,
      "checked": 19998,
      "remaining": 2,
-     "days": 7.3,
-     "covered_by_register": 837,
-     "companies": 5497
+     "days": 7.2,
+     "covered_by_register": 16892,
+     "companies": 5500
     }
    ],
    "passes": [
@@ -66,9 +66,9 @@
      "key": "new",
      "n": 1,
      "label": "New registrations",
-     "from_acn": "705149506",
-     "to_acn": "705181497",
-     "total": 3200,
+     "from_acn": "705181504",
+     "to_acn": "705211490",
+     "total": 3000,
      "outstanding": 0,
      "why": "Everything issued since the last finished sweep. First in the queue on every run. This is the number that says whether you are current."
     },
@@ -76,8 +76,8 @@
      "key": "gaps",
      "n": 2,
      "label": "Never looked at",
-     "from_acn": "704949502",
-     "to_acn": "705149499",
+     "from_acn": "704981500",
+     "to_acn": "705181497",
      "total": 20000,
      "outstanding": 2,
      "why": "Slots inside the trailing window that no run has ever queried - what a run that ran out of clock leaves behind. Nothing has seen these, so they outrank re-checks."
@@ -86,22 +86,22 @@
      "key": "recheck",
      "n": 3,
      "label": "Second look at empty slots",
-     "from_acn": "704331493",
-     "to_acn": "704981493",
+     "from_acn": "704361491",
+     "to_acn": "705011490",
      "total": 0,
      "outstanding": 0,
      "bands": [
       {
        "band": "20k-27k back",
        "outstanding": 0,
-       "from_acn": "704911491",
-       "to_acn": "704981493"
+       "from_acn": "704941499",
+       "to_acn": "705011490"
       },
       {
        "band": "72k-85k back",
        "outstanding": 0,
-       "from_acn": "704331493",
-       "to_acn": "704461496"
+       "from_acn": "704361491",
+       "to_acn": "704491494"
       }
      ],
      "why": "Slots already queried that came back empty. ACNs are issued ahead of use, so a company can appear in a slot an earlier run found bare. Each gets exactly two more looks, timed to the two observed lag clusters."
@@ -112,101 +112,140 @@
      "label": "Shelf companies, re-queried",
      "from_acn": "",
      "to_acn": "",
-     "total": 92,
-     "outstanding": 92,
+     "total": 103,
+     "outstanding": 103,
      "rolling": true,
      "why": "Companies registered under a numeric placeholder name and renamed later - re-asked for 120 days. This never reaches zero by design; it is a rolling window, not a backlog."
     }
    ],
    "buckets": [
     {
-     "from": "704949502",
-     "to": "704968829",
-     "checked": 1933,
-     "slots": 1933,
+     "from": "704981500",
+     "to": "705000657",
+     "checked": 1916,
+     "slots": 1916,
      "zone": "catchup"
     },
     {
-     "from": "704968838",
-     "to": "704988152",
-     "checked": 1933,
-     "slots": 1933,
+     "from": "705000666",
+     "to": "705019816",
+     "checked": 1916,
+     "slots": 1916,
      "zone": "catchup"
     },
     {
-     "from": "704988161",
-     "to": "705007487",
-     "checked": 1933,
-     "slots": 1933,
+     "from": "705019825",
+     "to": "705038973",
+     "checked": 1916,
+     "slots": 1916,
      "zone": "catchup"
     },
     {
-     "from": "705007496",
-     "to": "705026811",
-     "checked": 1933,
-     "slots": 1933,
+     "from": "705038982",
+     "to": "705058135",
+     "checked": 1916,
+     "slots": 1916,
      "zone": "catchup"
     },
     {
-     "from": "705026820",
-     "to": "705046144",
-     "checked": 1933,
-     "slots": 1933,
+     "from": "705058144",
+     "to": "705077292",
+     "checked": 1916,
+     "slots": 1916,
      "zone": "catchup"
     },
     {
-     "from": "705046153",
-     "to": "705065470",
-     "checked": 1933,
-     "slots": 1933,
+     "from": "705077309",
+     "to": "705096457",
+     "checked": 1916,
+     "slots": 1916,
      "zone": "catchup"
     },
     {
-     "from": "705065489",
-     "to": "705084804",
-     "checked": 1933,
-     "slots": 1933,
+     "from": "705096466",
+     "to": "705115617",
+     "checked": 1916,
+     "slots": 1916,
      "zone": "catchup"
     },
     {
-     "from": "705084813",
-     "to": "705104132",
-     "checked": 1933,
-     "slots": 1933,
+     "from": "705115626",
+     "to": "705134774",
+     "checked": 1916,
+     "slots": 1916,
      "zone": "catchup"
     },
     {
-     "from": "705104141",
-     "to": "705123468",
-     "checked": 1933,
-     "slots": 1933,
+     "from": "705134783",
+     "to": "705153939",
+     "checked": 1914,
+     "slots": 1916,
      "zone": "catchup"
     },
     {
-     "from": "705123477",
-     "to": "705142794",
-     "checked": 1931,
-     "slots": 1933,
+     "from": "705153948",
+     "to": "705173093",
+     "checked": 1916,
+     "slots": 1916,
      "zone": "catchup"
     },
     {
-     "from": "705142801",
-     "to": "705162125",
-     "checked": 1933,
-     "slots": 1933,
+     "from": "705173100",
+     "to": "705192258",
+     "checked": 1916,
+     "slots": 1916,
      "zone": "catchup"
     },
     {
-     "from": "705162134",
-     "to": "705181497",
-     "checked": 1937,
-     "slots": 1937,
+     "from": "705192267",
+     "to": "705211490",
+     "checked": 1924,
+     "slots": 1924,
      "zone": "new"
     }
    ]
   }
  },
  "stacks": [
+  {
+   "stem": "SUNNYVALE",
+   "first": "2026-12-22",
+   "has_bidco": true,
+   "finco": false,
+   "phased": false,
+   "members": [
+    {
+     "acn": "705208377",
+     "name": "SUNNYVALE HOLDCO PTY LTD",
+     "date": "2026-12-22",
+     "role": "HOLDCO",
+     "suburb": "SYDNEY",
+     "state": "NSW",
+     "via": "API",
+     "first_seen": "2026-12-22T10:41:18+00:00"
+    },
+    {
+     "acn": "705208975",
+     "name": "SUNNYVALE MIDCO PTY LTD",
+     "date": "2026-12-22",
+     "role": "MIDCO",
+     "suburb": "SYDNEY",
+     "state": "NSW",
+     "via": "API",
+     "first_seen": "2026-12-22T10:41:18+00:00"
+    },
+    {
+     "acn": "705209374",
+     "name": "SUNNYVALE BIDCO PTY LTD",
+     "date": "2026-12-22",
+     "role": "BIDCO",
+     "suburb": "SYDNEY",
+     "state": "NSW",
+     "via": "API",
+     "first_seen": "2026-12-22T10:41:18+00:00"
+    }
+   ]
+  },
   {
    "stem": "TILES",
    "first": "2026-12-21",
@@ -268,6 +307,16 @@
  ],
  "singles": [],
  "role_only": [
+  {
+   "acn": "705203774",
+   "name": "KINGSRIDGE HOLD CO PTY LTD",
+   "date": "2026-12-22",
+   "role": "HOLDCO",
+   "suburb": "TRAFALGAR SOUTH",
+   "state": "VIC",
+   "via": "API",
+   "first_seen": "2026-12-22T10:41:18+00:00"
+  },
   {
    "acn": "705168789",
    "name": "AIRTRUNK MEL2 FINCO PTY LTD",
