@@ -3576,5 +3576,17 @@
   "stem": "SUNNYVALE",
   "suburb": "SYDNEY",
   "via": "API"
+ },
+ "705222260": {
+  "acn": "705222260",
+  "date": "2026-12-23",
+  "first_seen": "2026-12-23T04:08:27+00:00",
+  "in_register": false,
+  "name": "JJ HOLDCO PTY LTD",
+  "role": "HOLDCO",
+  "state": "NSW",
+  "stem": "JJ",
+  "suburb": "SANS SOUCI",
+  "via": "API"
  }
 }
