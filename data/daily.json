@@ -1,8 +1,8 @@
 {
  "run": {
-  "started_utc": "2026-12-23T09:06:41+00:00",
-  "finished_utc": "2026-12-23T09:10:57+00:00",
-  "elapsed_min": 4.3,
+  "started_utc": "2026-12-23T13:00:23+00:00",
+  "finished_utc": "2026-12-23T13:03:49+00:00",
+  "elapsed_min": 3.4,
   "status": "ok",
   "error": "",
   "frontier_base": 70522947,
@@ -10,10 +10,10 @@
    "705029474",
    "705229474"
   ],
-  "slots_swept": 103,
-  "slots_queued": 103,
+  "slots_swept": 63,
+  "slots_queued": 63,
   "slots_left": 0,
-  "gaps_queued": 2,
+  "gaps_queued": 0,
   "recheck_queued": 0,
   "companies": 29584,
   "trailing_slots": 20000,
@@ -30,7 +30,7 @@
    "companies": 5493,
    "register_known": true,
    "register_to_acn": "705150410",
-   "slots_per_day": 2803,
+   "slots_per_day": 2814,
    "rate_per_min": 48,
    "run_minutes": 335,
    "zones": [
