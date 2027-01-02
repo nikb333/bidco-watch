@@ -1,10 +1,10 @@
 {
- "phase": "running",
- "done": 50,
+ "phase": "idle",
+ "done": 63,
  "total": 63,
- "companies": 29634,
+ "companies": 29647,
  "started_utc": "2027-01-02T13:00:16+00:00",
- "updated_utc": "2027-01-02T13:03:15Z",
+ "updated_utc": "2027-01-02T13:03:33Z",
  "rate_per_min": 48,
  "run_url": "https://github.com/nikb333/bidco-watch/actions/runs/53300769177"
 }
