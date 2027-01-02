@@ -1,8 +1,8 @@
 {
  "run": {
-  "started_utc": "2027-01-01T13:00:16+00:00",
-  "finished_utc": "2027-01-01T13:03:38+00:00",
-  "elapsed_min": 3.4,
+  "started_utc": "2027-01-02T13:00:16+00:00",
+  "finished_utc": "2027-01-02T13:03:36+00:00",
+  "elapsed_min": 3.3,
   "status": "ok",
   "error": "",
   "frontier_base": 70522947,
@@ -30,7 +30,7 @@
    "companies": 5493,
    "register_known": true,
    "register_to_acn": "705150410",
-   "slots_per_day": 2223,
+   "slots_per_day": 2246,
    "rate_per_min": 48,
    "run_minutes": 335,
    "zones": [
@@ -43,7 +43,7 @@
      "slots": 20001,
      "checked": 20001,
      "remaining": 0,
-     "days": 9.0,
+     "days": 8.9,
      "covered_by_register": 12095,
      "companies": 5493
     }
